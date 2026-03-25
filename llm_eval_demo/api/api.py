@@ -3,11 +3,11 @@ from openai import OpenAI
 from google import genai
 
 # API KEY
-OPENAI_KEY = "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"
-DEEPSEEK_KEY = "sk-931bc456f9584a06ac979a49c9e473b4"
-QWEN_KEY = "sk-4182d12a465c42ef99dcde702d8a743a"
-GEMINI_KEY = "AIzaSyAf_MXHOBVwBbo47n7LlsvwSWAo8UzDawo"
-TOGETHER_KEY = "tgp_v1_ehYZtxXGMTJ8kjd9mrjxXrQcpl_7muZYtEfxcZGax4c"
+OPENAI_KEY = ""
+DEEPSEEK_KEY = ""
+QWEN_KEY = ""
+GEMINI_KEY = ""
+TOGETHER_KEY = ""
 
 
 # # ---------------- GPT ----------------
