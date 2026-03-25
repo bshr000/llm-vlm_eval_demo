@@ -2,12 +2,7 @@ import os
 from openai import OpenAI
 from google import genai
 
-# API KEY
-OPENAI_KEY = ""
-DEEPSEEK_KEY = ""
-QWEN_KEY = ""
-GEMINI_KEY = ""
-TOGETHER_KEY = ""
+
 
 
 # # ---------------- GPT ----------------

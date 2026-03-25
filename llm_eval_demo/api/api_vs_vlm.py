@@ -11,13 +11,7 @@ from openai import OpenAI
 from google import genai
 import re
 
-#  API Key
-OPENAI_API_KEY = ""
-DEEPSEEK_API_KEY = ""
-QWEN_API_KEY = ""
-GEMINI_API_KEY = ""
-TOGETHER_API_KEY = ""
-ANTHROPIC_API_KEY = "" 
+
 
 
 #  VLM 模型注册表：厂家 + 模型

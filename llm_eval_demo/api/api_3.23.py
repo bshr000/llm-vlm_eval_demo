@@ -9,14 +9,6 @@ import anthropic
 from together import Together
 
 
-#  API Key
-OPENAI_API_KEY = ""
-DEEPSEEK_API_KEY = ""
-QWEN_API_KEY = ""
-GEMINI_API_KEY = ""
-TOGETHER_API_KEY = ""
-ANTHROPIC_API_KEY = ""   
-
 
 
 # 默认模型配置
