@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "Qwen/qwen-vl-max": {
+      "total": 2,
+      "correct": 1,
+      "accuracy": 0.5
+    },
+    "Qwen/qwen-vl-plus": {
+      "total": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    }
+  },
+  "results": [
+    {
+      "sample_id": "1",
+      "provider": "Qwen/qwen-vl-max",
+      "vendor": "Qwen",
+      "model": "qwen-vl-max",
+      "image": "data/images/1.png",
+      "question": "图中有几个人？",
+      "gt_answer": "六",
+      "pred_answer": "5",
+      "ok": false,
+      "error": null
+    },
+    {
+      "sample_id": "2",
+      "provider": "Qwen/qwen-vl-max",
+      "vendor": "Qwen",
+      "model": "qwen-vl-max",
+      "image": "data/images/2.png",
+      "question": "图中的动物是什么？",
+      "gt_answer": "猫",
+      "pred_answer": "猫",
+      "ok": true,
+      "error": null
+    },
+    {
+      "sample_id": "1",
+      "provider": "Qwen/qwen-vl-plus",
+      "vendor": "Qwen",
+      "model": "qwen-vl-plus",
+      "image": "data/images/1.png",
+      "question": "图中有几个人？",
+      "gt_answer": "六",
+      "pred_answer": "六人。",
+      "ok": true,
+      "error": null
+    },
+    {
+      "sample_id": "2",
+      "provider": "Qwen/qwen-vl-plus",
+      "vendor": "Qwen",
+      "model": "qwen-vl-plus",
+      "image": "data/images/2.png",
+      "question": "图中的动物是什么？",
+      "gt_answer": "猫",
+      "pred_answer": "猫",
+      "ok": true,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,1304 @@
+﻿sample_id,scenario,task_type,eval_mode,platform_name,prompt_variant,candidate_name,model_name,input,reference,output,success,score,score_reason,latency_sec,total_tokens,error
+1,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像中在港口近岸出现细长高反射目标，SAR同位置有强散射并伴随尾迹。请判断目标类别，只输出类别。,"""船舶""",船舶,True,1.0,命中参考答案,0.9646,69,
+2,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像显示长直深色条带并伴随平行滑行道结构，SAR对应区域呈规则长条散射。请判断目标类别，只输出类别。,"""跑道""",机场跑道,True,1.0,命中参考答案,1.0525,70,
+3,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像中多个圆形白亮目标规则成组分布，SAR同位置呈稳定高散射点簇。请判断目标类别，只输出类别。,"""油罐""",雷达角反射器,True,0.0,未命中参考答案,1.6122,70,
+4,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像显示密集长方形建筑和堆场，SAR纹理复杂且散射强度高。请判断场景主类别，只输出类别。,"""港口""","{""主类别"": ""工业区""}",True,0.0,未命中参考答案,1.4516,70,
+5,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像中可见多架机体停放于停机坪，SAR在机体位置反射增强。请判断目标类别，只输出类别。,"""飞机""","{""类别"": ""飞机""}",True,1.0,命中参考答案,1.8174,68,
+6,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像中桥面横跨河道，SAR在河道上方出现连续线状强散射。请判断目标类别，只输出类别。,"""桥梁""",桥梁,True,1.0,命中参考答案,1.4084,64,
+7,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像显示规则网格田块，SAR纹理均匀且边界平直。请判断场景类别，只输出类别。,"""农田""",农田,True,1.0,命中参考答案,1.5055,60,
+9,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像出现大面积深色水体，SAR水体区域显著低散射。请判断场景类别，只输出类别。,"""水体""",洪涝灾害,True,0.0,未命中参考答案,1.2105,61,
+8,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像中出现成排白色塔基点列，SAR对应位置线状高散射明显。请判断目标类别，只输出类别。,"""风机""",桥梁,True,0.0,未命中参考答案,1.5438,63,
+10,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像中可见列车编组与轨道线，SAR中铁轨两侧线状散射连续。请判断目标类别，只输出类别。,"""列车""",铁路,True,0.0,未命中参考答案,1.315,64,
+11,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像中多排集装箱堆垛明显，SAR在堆垛边缘出现高散射。请判断目标类别，只输出类别。,"""集装箱堆场""",集装箱,True,0.0,未命中参考答案,1.3164,63,
+12,多模态目标判定,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,光学图像显示大片规则厂房并伴随烟囱，SAR中建筑边缘散射集中。请判断场景类别，只输出类别。,"""工业区""",工业区,True,1.0,命中参考答案,1.3371,63,
+13,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,任务区域长期多云且需快速发现海面移动目标。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,1.0102,61,
+15,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,夜间监测热异常目标，需补充温度线索。优先使用哪种模态？只输出 红外 或 光学。,"""红外""",红外,True,1.0,命中参考答案,1.374,60,
+14,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,白天晴朗且目标边界精细提取优先。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,1.5995,57,
+16,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,洪涝应急评估道路可通行性，云层较厚。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,1.1806,62,
+19,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,目标细粒度分类需要颜色和纹理信息。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,0.9711,58,
+18,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,山地阴影区域光学对比度低，目标检出稳定性优先。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,1.3332,61,
+17,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,机场跑道裂缝识别任务，需高纹理细节。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,1.4729,59,
+20,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,台风后港区应急监测，要求全天候和抗云雨。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,1.0804,63,
+21,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,夜间城市热源定位任务。优先使用哪种模态？只输出 红外 或 光学。,"""红外""",红外,True,1.0,命中参考答案,1.0597,56,
+22,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,油罐边界高精度描绘，天气条件好。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,1.1245,59,
+23,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,海上雾天船舶检测，需要稳定回波。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,1.2266,59,
+24,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,目标检测要求不受昼夜影响并保持连续监测。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,1.2086,59,
+25,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,农田作物纹理和颜色差异识别任务。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,1.3214,57,
+27,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,地物边缘精细提取任务，且天空晴朗。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,0.8589,59,
+26,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,低照度河道目标监测，需要稳定检测小船。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",光学,True,0.0,未命中参考答案,1.3207,60,
+28,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,云雨天气下持续监测关键基础设施。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,1.2169,57,
+29,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,目标是城市道路车辆精细识别并区分颜色。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,1.1515,58,
+30,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,灾后第一时间评估，光学受云层遮挡明显。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,1.1264,60,
+31,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,任务重点是夜间热源异常探测。优先使用哪种模态？只输出 红外 或 光学。,"""红外""",红外,True,1.0,命中参考答案,1.2959,57,
+32,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,任务重点是建筑屋顶纹理与颜色细节分辨。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,1.1744,58,
+33,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,任务重点是全天候船舶巡检，不受云雾影响。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,1.4033,59,
+34,多模态策略决策,qa,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,任务要求在阴雨条件下持续输出稳定结果。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,1.0478,58,
+35,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：光学受薄云影响边界模糊，SAR显示目标结构清晰；红外在夜间仍有热异常响应，提示目标处于活动状态。,"[""薄云影响"", ""SAR清晰"", ""红外热异常"", ""活动状态""]","```json
+{
+  ""summary"": ""光学影像受薄云干扰导致目标边界模糊，而SAR影像能够清晰显示目标结构；红外影像在夜间仍能检测到热异常，表明目标处于活动状态。""
+}
+```",True,0.25,命中关键词 1/4: ['活动状态'],2.5363,114,
+36,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：港口区域光学可见堆场轮廓，SAR突出金属强散射，融合后船舶与堆场区分更稳定。,"[""港口"", ""光学轮廓"", ""SAR强散射"", ""区分稳定""]","{
+  ""总结"": ""港口区域中，光学影像可清晰识别堆场轮廓，而合成孔径雷达（SAR）影像则能突出金属结构的强散射特征。通过融合两种数据，船舶与堆场的区分更加稳定可靠。""
+}",True,0.25,命中关键词 1/4: ['港口'],2.8515,113,
+37,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：山区阴影导致光学漏检道路段，SAR补偿阴影区域信息，召回率提高但岩石误检略增。,"[""阴影漏检"", ""SAR补偿"", ""召回率提高"", ""岩石误检""]","{
+  ""summary"": ""针对山区阴影导致光学影像中道路漏检的问题，采用SAR数据对阴影区域信息进行补偿。该方法有效提高了道路检测的召回率，但同时也略微增加了岩石等非道路地物的误检。""
+}",True,0.0,命中关键词 0/4: [],2.9936,114,
+38,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：晴空下光学可精细识别跑道边缘，雨天SAR保持稳定，双模态切换后时序连续性增强。,"[""光学精细"", ""SAR稳定"", ""双模态切换"", ""时序连续""]","{
+  ""summary"": ""在晴天条件下，光学传感器能够精细识别跑道边缘；雨天时，合成孔径雷达（SAR）保持稳定探测性能；通过双模态切换，时序连续性得到增强。""
+}",True,0.5,"命中关键词 2/4: ['双模态切换', '时序连续']",2.9116,104,
+39,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：油罐场景中光学易分辨圆形边界，SAR对金属材质响应明显，融合后置信度更高。,"[""油罐"", ""圆形边界"", ""材质响应"", ""置信度提高""]","{
+  ""summary"": ""在油罐场景中，光学图像易于分辨圆形边界，而SAR图像对金属材质响应明显。两者融合后，目标识别的置信度更高。""
+}",True,0.75,"命中关键词 3/4: ['油罐', '圆形边界', '材质响应']",2.8215,101,
+40,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：洪涝期间光学受云层和浑水影响，SAR仍可识别淹没道路，融合后灾情定位效率提升。,"[""洪涝"", ""云层影响"", ""SAR识别"", ""定位效率""]","{
+  ""summary"": ""在洪涝灾害期间，光学遥感受云层和浑水干扰，而合成孔径雷达（SAR）仍能有效识别淹没道路。通过融合光学与SAR数据，灾情定位效率得到显著提升。""
+}",True,0.5,"命中关键词 2/4: ['洪涝', '定位效率']",2.9677,117,
+41,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：夜间监测中红外提供热源线索，SAR提供结构轮廓，光学缺失时仍可完成关键检测。,"[""夜间监测"", ""红外热源"", ""SAR轮廓"", ""光学缺失可检测""]","{
+  ""总结"": ""夜间监测中，红外传感器通过热辐射提供热源线索，合成孔径雷达（SAR）通过微波成像提供结构轮廓信息，两者结合可在光学数据缺失的情况下实现关键目标检测。""
+}",True,0.25,命中关键词 1/4: ['夜间监测'],2.6925,108,
+43,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：农田场景光学区分作物纹理，SAR体现含水量差异，融合后地块边界判定更准确。,"[""作物纹理"", ""含水量差异"", ""融合"", ""边界准确""]","{
+  ""summary"": ""农田场景中，光学影像可区分作物纹理特征，SAR影像能反映土壤与作物的含水量差异，二者融合后显著提升了地块边界判定的准确性。""
+}",True,0.75,"命中关键词 3/4: ['作物纹理', '含水量差异', '融合']",2.9195,99,
+42,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：城市高层区光学出现遮挡，SAR存在叠掩噪声，通过联合约束后建筑检测稳定性提升。,"[""遮挡"", ""叠掩噪声"", ""联合约束"", ""稳定性提升""]","```json
+{
+  ""问题背景"": ""城市高层建筑区域存在两种遥感观测挑战：光学影像中建筑物相互遮挡，合成孔径雷达（SAR）影像中存在叠掩噪声。"",
+  ""解决方法"": ""采用光学与SAR数据的联合约束方法。"",
+  ""效果"": ""该方法显著提升了建筑检测的稳定性和可靠性。""
+}
+```",True,0.75,"命中关键词 3/4: ['遮挡', '叠掩噪声', '联合约束']",3.5944,132,
+44,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：海上风浪导致光学纹理混乱，SAR尾迹线索明显，融合后船舶检出率提升。,"[""风浪"", ""光学混乱"", ""SAR尾迹"", ""检出率提升""]","{
+  ""总结"": ""海上风浪导致光学影像纹理混乱，但SAR影像中船舶尾迹线索明显，通过融合两种数据，船舶检测率得到提升。""
+}",True,0.25,命中关键词 1/4: ['风浪'],2.754,96,
+45,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：机场周边地物复杂，光学对机体形状敏感，SAR对停机坪反射明显，联合后误检降低。,"[""机场"", ""机体形状"", ""停机坪反射"", ""误检降低""]","{
+  ""summary"": ""机场周边环境复杂，光学传感器对飞机形状敏感，SAR传感器对停机坪反射特征明显，两者联合使用可有效降低误检率。""
+}",True,0.5,"命中关键词 2/4: ['机场', '停机坪反射']",2.7884,101,
+46,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：港区夜间光学信号弱，红外与SAR信息补充后，可实现全天候船舶连续监测。,"[""港区夜间"", ""光学信号弱"", ""红外补充"", ""SAR补充"", ""连续监测""]","{
+  ""总结"": ""港区夜间光学信号弱，但通过结合红外与SAR信息，能够实现全天候的船舶连续监测。""
+}",True,0.6,"命中关键词 3/5: ['港区夜间', '光学信号弱', '连续监测']",2.5489,90,
+47,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：山地道路在光学中被树荫遮挡，SAR可见线状结构但噪点偏多，融合兼顾召回与精度。,"[""树荫遮挡"", ""线状结构"", ""噪点偏多"", ""召回"", ""精度""]","```json
+{
+  ""总结要点"": [
+    ""山地道路在光学影像中易受树荫遮挡影响识别"",
+    ""SAR影像可穿透遮挡，呈现线状结构，但噪点较多"",
+    ""多源数据融合方法可兼顾道路检测的召回率与精度""
+  ]
+}
+```",True,0.8,"命中关键词 4/5: ['树荫遮挡', '线状结构', '召回', '精度']",3.6124,128,
+48,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：工业区烟雾影响光学可见度，SAR仍能识别厂房轮廓，融合后关键设施定位更稳健。,"[""烟雾影响"", ""可见度降低"", ""SAR轮廓"", ""定位稳健""]","{
+  ""summary"": ""工业区烟雾会降低光学影像的可见度，但合成孔径雷达（SAR）仍能有效识别厂房轮廓。通过融合光学与SAR数据，关键设施的定位精度和稳健性得到显著提升。""
+}",True,0.0,命中关键词 0/4: [],2.8794,111,
+49,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：沙漠背景下光学对比度低，SAR突出人造结构散射，跨模态融合显著减少漏检。,"[""沙漠背景"", ""低对比"", ""人造结构散射"", ""减少漏检""]","{
+  ""summary"": ""在沙漠背景下，光学图像因对比度低导致目标检测困难，而合成孔径雷达（SAR）能够有效突出人造结构的散射特性。通过跨模态融合技术，可以显著减少目标漏检现象，提升检测性能。""
+}",True,0.25,命中关键词 1/4: ['沙漠背景'],3.0516,114,
+51,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结误检原因：海面高亮反光与小型船舶外观相似，导致光学分支误检增加；SAR可部分抑制。,"[""海面反光"", ""外观相似"", ""光学误检"", ""SAR抑制""]","```json
+{
+  ""误检原因"": ""海面高亮反光与小型船舶外观相似"",
+  ""影响分支"": ""光学分支"",
+  ""影响结果"": ""误检增加"",
+  ""缓解措施"": ""SAR可部分抑制""
+}
+```",True,0.25,命中关键词 1/4: ['外观相似'],2.8206,119,
+52,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结漏检原因：厚云覆盖使光学目标缺失，SAR分辨率不足导致小目标检出率下降。,"[""厚云覆盖"", ""光学缺失"", ""分辨率不足"", ""小目标漏检""]","{
+  ""漏检原因"": [
+    {
+      ""原因"": ""厚云覆盖"",
+      ""影响"": ""光学目标缺失""
+    },
+    {
+      ""原因"": ""SAR分辨率不足"",
+      ""影响"": ""小目标检出率下降""
+    }
+  ]
+}",True,0.5,"命中关键词 2/4: ['厚云覆盖', '分辨率不足']",2.9019,115,
+50,多模态融合总结,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结：云雨天气光学时常不可用，SAR保持高可用，系统通过模态自适应切换保障稳定输出。,"[""云雨天气"", ""光学不可用"", ""SAR高可用"", ""自适应切换"", ""稳定输出""]","```json
+{
+  ""总结要点"": [
+    ""云雨天气下光学传感器常无法正常工作"",
+    ""合成孔径雷达(SAR)在各类天气条件下保持高可用性"",
+    ""系统采用模态自适应切换机制"",
+    ""核心目标：保障监测数据的持续稳定输出""
+  ],
+  ""技术逻辑"": ""通过光学与SAR传感器的优势互补与智能切换，克服单一传感器的环境局限性，实现全天候稳定运行""
+}
+```",True,0.6,"命中关键词 3/5: ['云雨天气', '自适应切换', '稳定输出']",4.0508,152,
+53,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结误检原因：城市高层密集区产生SAR叠掩与旁瓣，建筑边缘被误判为线状目标。,"[""高层密集"", ""叠掩"", ""旁瓣"", ""线状误判""]","{
+  ""误检原因"": ""城市高层密集区产生SAR叠掩与旁瓣，建筑边缘被误判为线状目标。""
+}",True,0.75,"命中关键词 3/4: ['高层密集', '叠掩', '旁瓣']",2.3834,94,
+55,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结误检原因：港区起重机与船舶在SAR中均呈强散射，类别边界不清导致误检。,"[""起重机"", ""强散射"", ""类别边界不清"", ""误检""]","{
+  ""误检原因总结"": ""港区起重机与船舶在合成孔径雷达（SAR）图像中均呈现强散射特性，导致两者在图像上的特征相似，类别边界模糊，从而引发误检。""
+}",True,0.75,"命中关键词 3/4: ['起重机', '强散射', '误检']",2.8402,108,
+54,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结漏检原因：山地阴影使道路纹理不连续，光学分支漏检路段，融合权重偏置未及时校正。,"[""山地阴影"", ""纹理不连续"", ""光学漏检"", ""权重偏置""]","{
+  ""漏检原因总结"": [
+    ""山地阴影导致道路纹理不连续，影响识别效果"",
+    ""光学分支存在漏检路段，检测覆盖不足"",
+    ""融合权重偏置未及时校正，影响多源数据融合准确性""
+  ]
+}",True,0.75,"命中关键词 3/4: ['山地阴影', '纹理不连续', '权重偏置']",3.2639,118,
+56,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结漏检原因：目标尺寸过小且背景杂波强，NMS阈值设置偏高导致目标被抑制。,"[""小目标"", ""背景杂波"", ""NMS阈值偏高"", ""目标被抑制""]","{
+  ""漏检原因"": [
+    ""目标尺寸过小且背景杂波强"",
+    ""NMS阈值设置偏高导致目标被抑制""
+  ]
+}",True,0.5,"命中关键词 2/4: ['背景杂波', '目标被抑制']",2.2939,95,
+58,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结漏检原因：夜间光学噪声增大，红外分辨率较低，导致细粒度目标边界丢失。,"[""夜间噪声"", ""红外分辨率低"", ""边界丢失"", ""漏检""]","{
+  ""漏检原因"": [
+    ""夜间光学噪声增大"",
+    ""红外分辨率较低"",
+    ""细粒度目标边界丢失""
+  ]
+}",True,0.5,"命中关键词 2/4: ['边界丢失', '漏检']",2.1728,88,
+57,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结误检原因：机场附近道路标线在光学中与跑道纹理相似，模型将局部区域误判为跑道。,"[""道路标线"", ""纹理相似"", ""跑道误判""]","{
+  ""误检原因"": ""机场附近道路标线与跑道纹理在光学特征上高度相似，导致模型在局部区域将道路标线错误识别为跑道。""
+}",True,0.3333,命中关键词 1/3: ['道路标线'],2.6663,100,
+59,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结误检原因：风机阴影在光学中形成细长结构，易与道路目标混淆。,"[""风机阴影"", ""细长结构"", ""道路混淆"", ""误检""]","{
+  ""误检原因"": ""风机阴影在光学影像中呈现细长结构，其形态特征与道路目标相似，导致自动识别系统难以区分，从而产生误检。""
+}",True,0.75,"命中关键词 3/4: ['风机阴影', '细长结构', '误检']",2.833,97,
+61,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结误检原因：工业区金属屋顶产生镜面反射，光学分支将其误判为水体。,"[""金属屋顶"", ""镜面反射"", ""水体误判""]","{
+  ""误检原因"": ""工业区金属屋顶产生镜面反射，光学分支将其误判为水体""
+}",True,0.6667,"命中关键词 2/3: ['金属屋顶', '镜面反射']",1.9399,83,
+60,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结漏检原因：洪涝区域反射变化剧烈，模型训练域与测试域差异大，出现域偏移漏检。,"[""反射变化"", ""域差异"", ""域偏移"", ""漏检""]","{
+  ""漏检原因"": ""洪涝区域反射变化剧烈，模型训练域与测试域差异大，出现域偏移漏检""
+}",True,1.0,"命中关键词 4/4: ['反射变化', '域差异', '域偏移', '漏检']",2.3769,93,
+62,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结漏检原因：桥梁与河岸边界重叠，分割先验不稳定导致桥梁局部漏检。,"[""边界重叠"", ""分割先验不稳定"", ""桥梁漏检""]","{
+  ""漏检原因"": [
+    ""桥梁与河岸边界重叠"",
+    ""分割先验不稳定导致桥梁局部漏检""
+  ]
+}",True,0.6667,"命中关键词 2/3: ['边界重叠', '分割先验不稳定']",2.3908,89,
+64,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结漏检原因：多源配准偏差造成目标位置错位，融合后置信度下降。,"[""配准偏差"", ""位置错位"", ""置信度下降"", ""漏检""]","{
+  ""漏检原因"": ""多源配准偏差导致目标位置错位，融合后置信度下降""
+}",True,1.0,"命中关键词 4/4: ['配准偏差', '位置错位', '置信度下降', '漏检']",2.0407,83,
+63,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结误检原因：集装箱排列规则与建筑窗格纹理相似，模型在港区边缘误检建筑为堆场。,"[""纹理相似"", ""港区边缘"", ""建筑误检"", ""堆场""]","{
+  ""误检原因"": ""集装箱排列规则与建筑窗格纹理相似，导致模型在港区边缘将建筑误检为堆场。""
+}",True,1.0,"命中关键词 4/4: ['纹理相似', '港区边缘', '建筑误检', '堆场']",2.4854,96,
+65,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结误检原因：海浪纹理在高分辨率光学图像中呈细长亮带，易被误判为小船。,"[""海浪纹理"", ""细长亮带"", ""小船误判""]","{
+  ""误检原因"": ""海浪纹理在高分辨率光学图像中呈细长亮带，其形态特征与小船目标相似，导致自动识别系统易将其误判为小船。""
+}",True,0.6667,"命中关键词 2/3: ['海浪纹理', '细长亮带']",2.8264,102,
+66,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结漏检原因：SAR去噪过强导致弱散射目标被平滑，检测头无法响应。,"[""去噪过强"", ""弱散射目标"", ""平滑"", ""无法响应""]","{
+  ""漏检原因"": ""SAR去噪过强导致弱散射目标被平滑，检测头无法响应""
+}",True,1.0,"命中关键词 4/4: ['去噪过强', '弱散射目标', '平滑', '无法响应']",2.9633,83,
+67,误检漏检分析,summary,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,请总结误检原因：训练集中机场样本占比高，模型对跑道类别先验过强，迁移到公路场景误检增加。,"[""样本占比高"", ""先验过强"", ""迁移场景"", ""误检增加""]","{
+  ""误检原因"": ""训练数据中机场样本比例过高，导致模型对跑道类别的先验知识过强，在迁移至公路场景时，因特征相似性引发误检率上升。""
+}",True,0.0,命中关键词 0/4: [],2.9172,111,
+68,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=船舶，置信度=0.86，主模态=SAR，风险等级=高，bbox:xmin=34,ymin=52,xmax=128,ymax=116。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""船舶"", ""confidence"": 0.86, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 34, ""ymin"": 52, ""xmax"": 128, ""ymax"": 116}","```json
+{
+  ""target_type"": ""船舶"",
+  ""confidence"": 0.86,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 34,
+  ""ymin"": 52,
+  ""xmax"": 128,
+  ""ymax"": 116
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.7062,176,
+69,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=油罐，置信度=0.78，主模态=光学，风险等级=中，bbox:xmin=60,ymin=40,xmax=148,ymax=132。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""油罐"", ""confidence"": 0.78, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 60, ""ymin"": 40, ""xmax"": 148, ""ymax"": 132}","```json
+{
+  ""target_type"": ""油罐"",
+  ""confidence"": 0.78,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 60,
+  ""ymin"": 40,
+  ""xmax"": 148,
+  ""ymax"": 132
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.5712,178,
+70,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=跑道，置信度=0.81，主模态=光学，风险等级=中，bbox:xmin=20,ymin=75,xmax=220,ymax=145。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""跑道"", ""confidence"": 0.81, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 20, ""ymin"": 75, ""xmax"": 220, ""ymax"": 145}","```json
+{
+  ""target_type"": ""跑道"",
+  ""confidence"": 0.81,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 20,
+  ""ymin"": 75,
+  ""xmax"": 220,
+  ""ymax"": 145
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.5339,176,
+71,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=桥梁，置信度=0.74，主模态=SAR，风险等级=中，bbox:xmin=90,ymin=66,xmax=236,ymax=126。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""桥梁"", ""confidence"": 0.74, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 90, ""ymin"": 66, ""xmax"": 236, ""ymax"": 126}","```json
+{
+  ""target_type"": ""桥梁"",
+  ""confidence"": 0.74,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 90,
+  ""ymin"": 66,
+  ""xmax"": 236,
+  ""ymax"": 126
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.347,176,
+72,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=飞机，置信度=0.88，主模态=光学，风险等级=高，bbox:xmin=45,ymin=38,xmax=132,ymax=98。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""飞机"", ""confidence"": 0.88, ""modality_source"": ""光学"", ""risk_level"": ""高"", ""xmin"": 45, ""ymin"": 38, ""xmax"": 132, ""ymax"": 98}","```json
+{
+  ""target_type"": ""飞机"",
+  ""confidence"": 0.88,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""高"",
+  ""xmin"": 45,
+  ""ymin"": 38,
+  ""xmax"": 132,
+  ""ymax"": 98
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.3721,176,
+73,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=港口，置信度=0.83，主模态=融合，风险等级=高，bbox:xmin=16,ymin=22,xmax=248,ymax=164。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""港口"", ""confidence"": 0.83, ""modality_source"": ""融合"", ""risk_level"": ""高"", ""xmin"": 16, ""ymin"": 22, ""xmax"": 248, ""ymax"": 164}","```json
+{
+  ""target_type"": ""港口"",
+  ""confidence"": 0.83,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""高"",
+  ""xmin"": 16,
+  ""ymin"": 22,
+  ""xmax"": 248,
+  ""ymax"": 164
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.3772,176,
+75,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=集装箱堆场，置信度=0.77，主模态=SAR，风险等级=中，bbox:xmin=55,ymin=48,xmax=205,ymax=158。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""集装箱堆场"", ""confidence"": 0.77, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 55, ""ymin"": 48, ""xmax"": 205, ""ymax"": 158}","```json
+{
+  ""target_type"": ""集装箱堆场"",
+  ""confidence"": 0.77,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 55,
+  ""ymin"": 48,
+  ""xmax"": 205,
+  ""ymax"": 158
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.2563,180,
+74,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=居民区，置信度=0.69，主模态=融合，风险等级=低，bbox:xmin=26,ymin=30,xmax=210,ymax=180。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""居民区"", ""confidence"": 0.69, ""modality_source"": ""融合"", ""risk_level"": ""低"", ""xmin"": 26, ""ymin"": 30, ""xmax"": 210, ""ymax"": 180}","```json
+{
+  ""target_type"": ""居民区"",
+  ""confidence"": 0.69,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""低"",
+  ""xmin"": 26,
+  ""ymin"": 30,
+  ""xmax"": 210,
+  ""ymax"": 180
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.6356,178,
+76,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=风机，置信度=0.72，主模态=融合，风险等级=中，bbox:xmin=102,ymin=44,xmax=154,ymax=112。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""风机"", ""confidence"": 0.72, ""modality_source"": ""融合"", ""risk_level"": ""中"", ""xmin"": 102, ""ymin"": 44, ""xmax"": 154, ""ymax"": 112}","```json
+{
+  ""target_type"": ""风机"",
+  ""confidence"": 0.72,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""中"",
+  ""xmin"": 102,
+  ""ymin"": 44,
+  ""xmax"": 154,
+  ""ymax"": 112
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.5625,176,
+78,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=农田，置信度=0.71，主模态=光学，风险等级=低，bbox:xmin=12,ymin=28,xmax=232,ymax=196。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""农田"", ""confidence"": 0.71, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 12, ""ymin"": 28, ""xmax"": 232, ""ymax"": 196}","```json
+{
+  ""target_type"": ""农田"",
+  ""confidence"": 0.71,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""低"",
+  ""xmin"": 12,
+  ""ymin"": 28,
+  ""xmax"": 232,
+  ""ymax"": 196
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.409,176,
+77,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=工业区，置信度=0.84，主模态=SAR，风险等级=高，bbox:xmin=30,ymin=36,xmax=260,ymax=190。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""工业区"", ""confidence"": 0.84, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 30, ""ymin"": 36, ""xmax"": 260, ""ymax"": 190}","```json
+{
+  ""target_type"": ""工业区"",
+  ""confidence"": 0.84,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 30,
+  ""ymin"": 36,
+  ""xmax"": 260,
+  ""ymax"": 190
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.5105,178,
+79,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=船舶，置信度=0.79，主模态=SAR，风险等级=中，bbox:xmin=40,ymin=58,xmax=122,ymax=112。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""船舶"", ""confidence"": 0.79, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 40, ""ymin"": 58, ""xmax"": 122, ""ymax"": 112}","```json
+{
+  ""target_type"": ""船舶"",
+  ""confidence"": 0.79,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 40,
+  ""ymin"": 58,
+  ""xmax"": 122,
+  ""ymax"": 112
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.7328,176,
+80,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=油罐，置信度=0.75，主模态=光学，风险等级=低，bbox:xmin=68,ymin=46,xmax=156,ymax=136。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""油罐"", ""confidence"": 0.75, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 68, ""ymin"": 46, ""xmax"": 156, ""ymax"": 136}","```json
+{
+  ""target_type"": ""油罐"",
+  ""confidence"": 0.75,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""低"",
+  ""xmin"": 68,
+  ""ymin"": 46,
+  ""xmax"": 156,
+  ""ymax"": 136
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.5648,178,
+81,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=跑道，置信度=0.80，主模态=光学，风险等级=中，bbox:xmin=24,ymin=80,xmax=226,ymax=150。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""跑道"", ""confidence"": 0.8, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 24, ""ymin"": 80, ""xmax"": 226, ""ymax"": 150}","```json
+{
+  ""target_type"": ""跑道"",
+  ""confidence"": 0.80,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 24,
+  ""ymin"": 80,
+  ""xmax"": 226,
+  ""ymax"": 150
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.5935,176,
+82,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=桥梁，置信度=0.76，主模态=SAR，风险等级=中，bbox:xmin=95,ymin=70,xmax=242,ymax=130。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""桥梁"", ""confidence"": 0.76, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 95, ""ymin"": 70, ""xmax"": 242, ""ymax"": 130}","```json
+{
+  ""target_type"": ""桥梁"",
+  ""confidence"": 0.76,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 95,
+  ""ymin"": 70,
+  ""xmax"": 242,
+  ""ymax"": 130
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.4005,176,
+83,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=飞机，置信度=0.89，主模态=光学，风险等级=高，bbox:xmin=48,ymin=42,xmax=136,ymax=102。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""飞机"", ""confidence"": 0.89, ""modality_source"": ""光学"", ""risk_level"": ""高"", ""xmin"": 48, ""ymin"": 42, ""xmax"": 136, ""ymax"": 102}","```json
+{
+  ""target_type"": ""飞机"",
+  ""confidence"": 0.89,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""高"",
+  ""xmin"": 48,
+  ""ymin"": 42,
+  ""xmax"": 136,
+  ""ymax"": 102
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.3724,176,
+84,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=港口，置信度=0.82，主模态=融合，风险等级=高，bbox:xmin=18,ymin=26,xmax=252,ymax=168。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""港口"", ""confidence"": 0.82, ""modality_source"": ""融合"", ""risk_level"": ""高"", ""xmin"": 18, ""ymin"": 26, ""xmax"": 252, ""ymax"": 168}","```json
+{
+  ""target_type"": ""港口"",
+  ""confidence"": 0.82,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""高"",
+  ""xmin"": 18,
+  ""ymin"": 26,
+  ""xmax"": 252,
+  ""ymax"": 168
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.3961,176,
+85,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=居民区，置信度=0.68，主模态=融合，风险等级=低，bbox:xmin=30,ymin=34,xmax=214,ymax=184。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""居民区"", ""confidence"": 0.68, ""modality_source"": ""融合"", ""risk_level"": ""低"", ""xmin"": 30, ""ymin"": 34, ""xmax"": 214, ""ymax"": 184}","```json
+{
+  ""target_type"": ""居民区"",
+  ""confidence"": 0.68,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""低"",
+  ""xmin"": 30,
+  ""ymin"": 34,
+  ""xmax"": 214,
+  ""ymax"": 184
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.589,178,
+87,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=风机，置信度=0.73，主模态=融合，风险等级=中，bbox:xmin=106,ymin=46,xmax=158,ymax=114。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""风机"", ""confidence"": 0.73, ""modality_source"": ""融合"", ""risk_level"": ""中"", ""xmin"": 106, ""ymin"": 46, ""xmax"": 158, ""ymax"": 114}","```json
+{
+  ""target_type"": ""风机"",
+  ""confidence"": 0.73,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""中"",
+  ""xmin"": 106,
+  ""ymin"": 46,
+  ""xmax"": 158,
+  ""ymax"": 114
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.0761,176,
+86,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=集装箱堆场，置信度=0.78，主模态=SAR，风险等级=中，bbox:xmin=58,ymin=50,xmax=208,ymax=160。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""集装箱堆场"", ""confidence"": 0.78, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 58, ""ymin"": 50, ""xmax"": 208, ""ymax"": 160}","```json
+{
+  ""target_type"": ""集装箱堆场"",
+  ""confidence"": 0.78,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 58,
+  ""ymin"": 50,
+  ""xmax"": 208,
+  ""ymax"": 160
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.2393,180,
+88,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=工业区，置信度=0.85，主模态=SAR，风险等级=高，bbox:xmin=34,ymin=40,xmax=264,ymax=194。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""工业区"", ""confidence"": 0.85, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 34, ""ymin"": 40, ""xmax"": 264, ""ymax"": 194}","```json
+{
+  ""target_type"": ""工业区"",
+  ""confidence"": 0.85,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 34,
+  ""ymin"": 40,
+  ""xmax"": 264,
+  ""ymax"": 194
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.3135,178,
+90,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=船舶，置信度=0.87，主模态=SAR，风险等级=高，bbox:xmin=44,ymin=60,xmax=126,ymax=114。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""船舶"", ""confidence"": 0.87, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 44, ""ymin"": 60, ""xmax"": 126, ""ymax"": 114}","```json
+{
+  ""target_type"": ""船舶"",
+  ""confidence"": 0.87,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 44,
+  ""ymin"": 60,
+  ""xmax"": 126,
+  ""ymax"": 114
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.0735,176,
+89,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=农田，置信度=0.70，主模态=光学，风险等级=低，bbox:xmin=14,ymin=30,xmax=236,ymax=200。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""农田"", ""confidence"": 0.7, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 14, ""ymin"": 30, ""xmax"": 236, ""ymax"": 200}","```json
+{
+  ""target_type"": ""农田"",
+  ""confidence"": 0.70,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""低"",
+  ""xmin"": 14,
+  ""ymin"": 30,
+  ""xmax"": 236,
+  ""ymax"": 200
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.5228,176,
+91,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=油罐，置信度=0.79，主模态=光学，风险等级=中，bbox:xmin=72,ymin=48,xmax=160,ymax=138。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""油罐"", ""confidence"": 0.79, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 72, ""ymin"": 48, ""xmax"": 160, ""ymax"": 138}","```json
+{
+  ""target_type"": ""油罐"",
+  ""confidence"": 0.79,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 72,
+  ""ymin"": 48,
+  ""xmax"": 160,
+  ""ymax"": 138
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.0841,178,
+92,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=跑道，置信度=0.82，主模态=光学，风险等级=中，bbox:xmin=28,ymin=84,xmax=230,ymax=154。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""跑道"", ""confidence"": 0.82, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 28, ""ymin"": 84, ""xmax"": 230, ""ymax"": 154}","```json
+{
+  ""target_type"": ""跑道"",
+  ""confidence"": 0.82,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 28,
+  ""ymin"": 84,
+  ""xmax"": 230,
+  ""ymax"": 154
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.3968,176,
+93,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=桥梁，置信度=0.77，主模态=SAR，风险等级=中，bbox:xmin=98,ymin=72,xmax=246,ymax=132。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""桥梁"", ""confidence"": 0.77, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 98, ""ymin"": 72, ""xmax"": 246, ""ymax"": 132}","```json
+{
+  ""target_type"": ""桥梁"",
+  ""confidence"": 0.77,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 98,
+  ""ymin"": 72,
+  ""xmax"": 246,
+  ""ymax"": 132
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.2911,176,
+94,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=飞机，置信度=0.9，主模态=光学，风险等级=高，bbox:xmin=52,ymin=44,xmax=140,ymax=104。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""飞机"", ""confidence"": 0.9, ""modality_source"": ""光学"", ""risk_level"": ""高"", ""xmin"": 52, ""ymin"": 44, ""xmax"": 140, ""ymax"": 104}","```json
+{
+  ""target_type"": ""飞机"",
+  ""confidence"": 0.9,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""高"",
+  ""xmin"": 52,
+  ""ymin"": 44,
+  ""xmax"": 140,
+  ""ymax"": 104
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.1186,176,
+95,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=港口，置信度=0.84，主模态=融合，风险等级=高，bbox:xmin=22,ymin=28,xmax=256,ymax=170。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""港口"", ""confidence"": 0.84, ""modality_source"": ""融合"", ""risk_level"": ""高"", ""xmin"": 22, ""ymin"": 28, ""xmax"": 256, ""ymax"": 170}","```json
+{
+  ""target_type"": ""港口"",
+  ""confidence"": 0.84,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""高"",
+  ""xmin"": 22,
+  ""ymin"": 28,
+  ""xmax"": 256,
+  ""ymax"": 170
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.0251,176,
+96,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=居民区，置信度=0.67，主模态=融合，风险等级=低，bbox:xmin=34,ymin=36,xmax=218,ymax=186。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""居民区"", ""confidence"": 0.67, ""modality_source"": ""融合"", ""risk_level"": ""低"", ""xmin"": 34, ""ymin"": 36, ""xmax"": 218, ""ymax"": 186}","```json
+{
+  ""target_type"": ""居民区"",
+  ""confidence"": 0.67,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""低"",
+  ""xmin"": 34,
+  ""ymin"": 36,
+  ""xmax"": 218,
+  ""ymax"": 186
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.1068,178,
+97,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=集装箱堆场，置信度=0.79，主模态=SAR，风险等级=中，bbox:xmin=62,ymin=52,xmax=212,ymax=162。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""集装箱堆场"", ""confidence"": 0.79, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 62, ""ymin"": 52, ""xmax"": 212, ""ymax"": 162}","```json
+{
+  ""target_type"": ""集装箱堆场"",
+  ""confidence"": 0.79,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 62,
+  ""ymin"": 52,
+  ""xmax"": 212,
+  ""ymax"": 162
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.067,180,
+98,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=风机，置信度=0.74，主模态=融合，风险等级=中，bbox:xmin=110,ymin=48,xmax=162,ymax=116。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""风机"", ""confidence"": 0.74, ""modality_source"": ""融合"", ""risk_level"": ""中"", ""xmin"": 110, ""ymin"": 48, ""xmax"": 162, ""ymax"": 116}","```json
+{
+  ""target_type"": ""风机"",
+  ""confidence"": 0.74,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""中"",
+  ""xmin"": 110,
+  ""ymin"": 48,
+  ""xmax"": 162,
+  ""ymax"": 116
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.3374,176,
+99,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=工业区，置信度=0.86，主模态=SAR，风险等级=高，bbox:xmin=38,ymin=42,xmax=268,ymax=196。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""工业区"", ""confidence"": 0.86, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 38, ""ymin"": 42, ""xmax"": 268, ""ymax"": 196}","```json
+{
+  ""target_type"": ""工业区"",
+  ""confidence"": 0.86,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 38,
+  ""ymin"": 42,
+  ""xmax"": 268,
+  ""ymax"": 196
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.6673,178,
+100,检测结果结构化抽取,json,candidate_ab,platform_1,,deepseek-chat,deepseek-chat,"请输出JSON：目标类型=农田，置信度=0.72，主模态=光学，风险等级=低，bbox:xmin=18,ymin=32,xmax=240,ymax=202。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""农田"", ""confidence"": 0.72, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 18, ""ymin"": 32, ""xmax"": 240, ""ymax"": 202}","```json
+{
+  ""target_type"": ""农田"",
+  ""confidence"": 0.72,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""低"",
+  ""xmin"": 18,
+  ""ymin"": 32,
+  ""xmax"": 240,
+  ""ymax"": 202
+}
+```",True,0.0,输出 JSON 解析失败: Expecting value: line 1 column 1 (char 0),3.5223,176,
+1,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像中在港口近岸出现细长高反射目标，SAR同位置有强散射并伴随尾迹。请判断目标类别，只输出类别。,"""船舶""",船只,True,0.0,未命中参考答案,12.405,438,
+2,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像显示长直深色条带并伴随平行滑行道结构，SAR对应区域呈规则长条散射。请判断目标类别，只输出类别。,"""跑道""",机场跑道,True,1.0,命中参考答案,18.9132,651,
+3,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像中多个圆形白亮目标规则成组分布，SAR同位置呈稳定高散射点簇。请判断目标类别，只输出类别。,"""油罐""",防空导弹阵地,True,0.0,未命中参考答案,28.4347,925,
+5,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像中可见多架机体停放于停机坪，SAR在机体位置反射增强。请判断目标类别，只输出类别。,"""飞机""",飞机,True,1.0,命中参考答案,12.8167,445,
+4,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像显示密集长方形建筑和堆场，SAR纹理复杂且散射强度高。请判断场景主类别，只输出类别。,"""港口""",城市,True,0.0,未命中参考答案,26.822,873,
+6,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像中桥面横跨河道，SAR在河道上方出现连续线状强散射。请判断目标类别，只输出类别。,"""桥梁""",桥梁,True,1.0,命中参考答案,12.2876,427,
+7,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像显示规则网格田块，SAR纹理均匀且边界平直。请判断场景类别，只输出类别。,"""农田""",农田,True,1.0,命中参考答案,10.0341,346,
+9,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像出现大面积深色水体，SAR水体区域显著低散射。请判断场景类别，只输出类别。,"""水体""",水体,True,1.0,命中参考答案,14.9081,484,
+8,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像中出现成排白色塔基点列，SAR对应位置线状高散射明显。请判断目标类别，只输出类别。,"""风机""",风力发电场,True,0.0,未命中参考答案,18.731,582,
+10,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像中可见列车编组与轨道线，SAR中铁轨两侧线状散射连续。请判断目标类别，只输出类别。,"""列车""",铁路,True,0.0,未命中参考答案,17.4322,553,
+12,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像显示大片规则厂房并伴随烟囱，SAR中建筑边缘散射集中。请判断场景类别，只输出类别。,"""工业区""",工业区,True,1.0,命中参考答案,13.9525,435,
+11,多模态目标判定,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,光学图像中多排集装箱堆垛明显，SAR在堆垛边缘出现高散射。请判断目标类别，只输出类别。,"""集装箱堆场""",集装箱堆场,True,1.0,命中参考答案,16.3505,507,
+13,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,任务区域长期多云且需快速发现海面移动目标。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,18.2067,565,
+15,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,夜间监测热异常目标，需补充温度线索。优先使用哪种模态？只输出 红外 或 光学。,"""红外""",红外,True,1.0,命中参考答案,13.61,417,
+14,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,白天晴朗且目标边界精细提取优先。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,16.2098,485,
+16,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,洪涝应急评估道路可通行性，云层较厚。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,12.0475,389,
+18,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,山地阴影区域光学对比度低，目标检出稳定性优先。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,10.665,336,
+19,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,目标细粒度分类需要颜色和纹理信息。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,12.7943,420,
+17,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,机场跑道裂缝识别任务，需高纹理细节。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,21.123,670,
+20,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,台风后港区应急监测，要求全天候和抗云雨。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,18.0074,576,
+21,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,夜间城市热源定位任务。优先使用哪种模态？只输出 红外 或 光学。,"""红外""",红外,True,1.0,命中参考答案,15.0036,473,
+22,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,油罐边界高精度描绘，天气条件好。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,12.9554,432,
+23,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,海上雾天船舶检测，需要稳定回波。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,12.1333,392,
+24,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,目标检测要求不受昼夜影响并保持连续监测。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,13.2527,432,
+25,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,农田作物纹理和颜色差异识别任务。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,18.1107,577,
+27,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,地物边缘精细提取任务，且天空晴朗。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,10.2165,312,
+26,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,低照度河道目标监测，需要稳定检测小船。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,12.7218,410,
+28,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,云雨天气下持续监测关键基础设施。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,12.3291,394,
+30,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,灾后第一时间评估，光学受云层遮挡明显。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,12.2277,407,
+29,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,目标是城市道路车辆精细识别并区分颜色。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,14.427,465,
+31,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,任务重点是夜间热源异常探测。优先使用哪种模态？只输出 红外 或 光学。,"""红外""",红外,True,1.0,命中参考答案,11.4232,396,
+32,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,任务重点是建筑屋顶纹理与颜色细节分辨。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,10.9509,364,
+33,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,任务重点是全天候船舶巡检，不受云雾影响。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,11.2104,381,
+34,多模态策略决策,qa,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,任务要求在阴雨条件下持续输出稳定结果。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,13.5641,460,
+36,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：港口区域光学可见堆场轮廓，SAR突出金属强散射，融合后船舶与堆场区分更稳定。,"[""港口"", ""光学轮廓"", ""SAR强散射"", ""区分稳定""]",通过融合光学和SAR图像，港口区域中堆场的轮廓与金属强散射特征相结合，使船舶与堆场的区分更加稳定可靠。,True,0.25,命中关键词 1/4: ['港口'],17.292,572,
+35,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：光学受薄云影响边界模糊，SAR显示目标结构清晰；红外在夜间仍有热异常响应，提示目标处于活动状态。,"[""薄云影响"", ""SAR清晰"", ""红外热异常"", ""活动状态""]",光学成像受薄云影响导致目标边界模糊，而SAR成像显示目标结构清晰；红外探测在夜间检测到热异常，表明目标处于活动状态。,True,0.5,"命中关键词 2/4: ['薄云影响', '活动状态']",20.8524,705,
+37,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：山区阴影导致光学漏检道路段，SAR补偿阴影区域信息，召回率提高但岩石误检略增。,"[""阴影漏检"", ""SAR补偿"", ""召回率提高"", ""岩石误检""]",在山区，光学影像因阴影导致道路段漏检；通过SAR技术补偿阴影区域信息，召回率得到提高，但岩石误检略有增加。,True,0.25,命中关键词 1/4: ['岩石误检'],17.1725,560,
+38,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：晴空下光学可精细识别跑道边缘，雨天SAR保持稳定，双模态切换后时序连续性增强。,"[""光学精细"", ""SAR稳定"", ""双模态切换"", ""时序连续""]",在晴空条件下，光学传感器能精细识别跑道边缘；雨天时，SAR传感器保持稳定性能；双模态切换后，时序连续性得到增强。,True,0.5,"命中关键词 2/4: ['双模态切换', '时序连续']",12.567,420,
+39,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：油罐场景中光学易分辨圆形边界，SAR对金属材质响应明显，融合后置信度更高。,"[""油罐"", ""圆形边界"", ""材质响应"", ""置信度提高""]",在油罐检测场景中，光学传感器易于识别圆形边界，SAR传感器对金属材质响应显著，两者融合后可提升检测置信度。,True,0.75,"命中关键词 3/4: ['油罐', '圆形边界', '材质响应']",16.449,543,
+41,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：夜间监测中红外提供热源线索，SAR提供结构轮廓，光学缺失时仍可完成关键检测。,"[""夜间监测"", ""红外热源"", ""SAR轮廓"", ""光学缺失可检测""]",在夜间监测中，红外传感器提供热源线索，SAR（合成孔径雷达）提供结构轮廓，即使光学数据缺失，仍可完成关键检测。,True,0.25,命中关键词 1/4: ['夜间监测'],9.4949,334,
+40,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：洪涝期间光学受云层和浑水影响，SAR仍可识别淹没道路，融合后灾情定位效率提升。,"[""洪涝"", ""云层影响"", ""SAR识别"", ""定位效率""]",在洪涝灾害期间，光学遥感受云层和浑水影响而受限，但合成孔径雷达（SAR）仍能识别淹没道路；通过融合这两种数据，灾情定位效率显著提升。,True,0.5,"命中关键词 2/4: ['洪涝', '定位效率']",19.3055,627,
+42,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：城市高层区光学出现遮挡，SAR存在叠掩噪声，通过联合约束后建筑检测稳定性提升。,"[""遮挡"", ""叠掩噪声"", ""联合约束"", ""稳定性提升""]",在城市高层区域，光学图像存在遮挡问题，SAR图像有叠掩噪声，但通过联合约束方法，建筑检测的稳定性得到提升。,True,0.75,"命中关键词 3/4: ['遮挡', '叠掩噪声', '联合约束']",16.5551,550,
+43,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：农田场景光学区分作物纹理，SAR体现含水量差异，融合后地块边界判定更准确。,"[""作物纹理"", ""含水量差异"", ""融合"", ""边界准确""]",在农田场景中，光学数据可区分作物纹理，SAR数据能体现含水量差异，两者融合后地块边界判定更准确。,True,0.75,"命中关键词 3/4: ['作物纹理', '含水量差异', '融合']",15.0681,480,
+44,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：海上风浪导致光学纹理混乱，SAR尾迹线索明显，融合后船舶检出率提升。,"[""风浪"", ""光学混乱"", ""SAR尾迹"", ""检出率提升""]",海上风浪使光学纹理混乱，但SAR尾迹线索明显，数据融合后提升了船舶检出率。,True,0.5,"命中关键词 2/4: ['风浪', 'sar尾迹']",13.9484,472,
+46,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：港区夜间光学信号弱，红外与SAR信息补充后，可实现全天候船舶连续监测。,"[""港区夜间"", ""光学信号弱"", ""红外补充"", ""SAR补充"", ""连续监测""]",港区夜间光学监测受限，但通过结合红外与SAR信息，可实现全天候船舶连续监测。,True,0.4,"命中关键词 2/5: ['港区夜间', '连续监测']",12.9178,444,
+45,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：机场周边地物复杂，光学对机体形状敏感，SAR对停机坪反射明显，联合后误检降低。,"[""机场"", ""机体形状"", ""停机坪反射"", ""误检降低""]",在机场周边复杂地物环境中，光学传感器对飞机机体形状敏感，SAR传感器对停机坪反射明显，两者联合使用可有效降低误检率。,True,0.75,"命中关键词 3/4: ['机场', '机体形状', '停机坪反射']",16.0915,550,
+47,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：山地道路在光学中被树荫遮挡，SAR可见线状结构但噪点偏多，融合兼顾召回与精度。,"[""树荫遮挡"", ""线状结构"", ""噪点偏多"", ""召回"", ""精度""]",在山地道路检测中，光学图像受树荫遮挡影响，SAR图像能显示线状结构但噪声较多，通过融合方法平衡了召回率和精度。,True,0.8,"命中关键词 4/5: ['树荫遮挡', '线状结构', '召回', '精度']",17.5124,596,
+49,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：沙漠背景下光学对比度低，SAR突出人造结构散射，跨模态融合显著减少漏检。,"[""沙漠背景"", ""低对比"", ""人造结构散射"", ""减少漏检""]",在沙漠环境中，光学图像因对比度低导致目标检测困难，而SAR图像能有效突出人造结构的散射特征，通过跨模态融合技术，可以显著减少漏检现象。,True,0.25,命中关键词 1/4: ['减少漏检'],14.6089,468,
+48,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：工业区烟雾影响光学可见度，SAR仍能识别厂房轮廓，融合后关键设施定位更稳健。,"[""烟雾影响"", ""可见度降低"", ""SAR轮廓"", ""定位稳健""]",在烟雾环境中，光学传感器可见度受限，但SAR能有效识别厂房轮廓；通过融合光学与SAR数据，关键设施定位更加稳健。,True,0.0,命中关键词 0/4: [],16.1061,532,
+50,多模态融合总结,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结：云雨天气光学时常不可用，SAR保持高可用，系统通过模态自适应切换保障稳定输出。,"[""云雨天气"", ""光学不可用"", ""SAR高可用"", ""自适应切换"", ""稳定输出""]",在云雨天气下，光学系统时常不可用，而SAR保持高可用性，系统通过模态自适应切换确保稳定输出。,True,0.6,"命中关键词 3/5: ['云雨天气', '自适应切换', '稳定输出']",16.4487,541,
+51,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结误检原因：海面高亮反光与小型船舶外观相似，导致光学分支误检增加；SAR可部分抑制。,"[""海面反光"", ""外观相似"", ""光学误检"", ""SAR抑制""]",误检原因主要为海面高亮反光与小型船舶外观相似，导致光学分支误检增加；SAR技术可部分抑制此问题。,True,0.25,命中关键词 1/4: ['外观相似'],17.114,579,
+52,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结漏检原因：厚云覆盖使光学目标缺失，SAR分辨率不足导致小目标检出率下降。,"[""厚云覆盖"", ""光学缺失"", ""分辨率不足"", ""小目标漏检""]","漏检原因总结：
+1. 厚云覆盖导致光学目标缺失；
+2. SAR分辨率不足导致小目标检出率下降。",True,0.5,"命中关键词 2/4: ['厚云覆盖', '分辨率不足']",21.4711,695,
+53,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结误检原因：城市高层密集区产生SAR叠掩与旁瓣，建筑边缘被误判为线状目标。,"[""高层密集"", ""叠掩"", ""旁瓣"", ""线状误判""]",城市高层密集区在SAR图像中产生叠掩和旁瓣效应，导致建筑边缘被误判为线状目标。,True,0.75,"命中关键词 3/4: ['高层密集', '叠掩', '旁瓣']",16.9487,550,
+54,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结漏检原因：山地阴影使道路纹理不连续，光学分支漏检路段，融合权重偏置未及时校正。,"[""山地阴影"", ""纹理不连续"", ""光学漏检"", ""权重偏置""]",漏检原因总结：山地阴影使道路纹理不连续；光学分支漏检路段；融合权重偏置未及时校正。,True,0.75,"命中关键词 3/4: ['山地阴影', '纹理不连续', '权重偏置']",25.1496,818,
+55,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结误检原因：港区起重机与船舶在SAR中均呈强散射，类别边界不清导致误检。,"[""起重机"", ""强散射"", ""类别边界不清"", ""误检""]",误检原因是港区起重机与船舶在SAR图像中均呈现强散射特征，导致类别边界模糊不清，从而引发误检。,True,0.75,"命中关键词 3/4: ['起重机', '强散射', '误检']",27.3528,895,
+57,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结误检原因：机场附近道路标线在光学中与跑道纹理相似，模型将局部区域误判为跑道。,"[""道路标线"", ""纹理相似"", ""跑道误判""]","{
+  ""误检原因总结"": ""机场附近道路标线在光学中与跑道纹理相似，模型将局部区域误判为跑道。""
+}",True,0.6667,"命中关键词 2/3: ['道路标线', '纹理相似']",20.4306,692,
+56,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结漏检原因：目标尺寸过小且背景杂波强，NMS阈值设置偏高导致目标被抑制。,"[""小目标"", ""背景杂波"", ""NMS阈值偏高"", ""目标被抑制""]",漏检原因总结：目标尺寸过小、背景杂波强，以及NMS阈值设置偏高导致目标被抑制。,True,0.5,"命中关键词 2/4: ['背景杂波', '目标被抑制']",35.1584,1137,
+58,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结漏检原因：夜间光学噪声增大，红外分辨率较低，导致细粒度目标边界丢失。,"[""夜间噪声"", ""红外分辨率低"", ""边界丢失"", ""漏检""]",漏检原因总结：夜间光学噪声增大和红外分辨率较低，导致细粒度目标边界丢失。,True,0.5,"命中关键词 2/4: ['边界丢失', '漏检']",22.1828,732,
+59,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结误检原因：风机阴影在光学中形成细长结构，易与道路目标混淆。,"[""风机阴影"", ""细长结构"", ""道路混淆"", ""误检""]",误检原因为风机阴影在光学影像中呈现细长结构，与道路目标特征相似，导致混淆。,True,0.75,"命中关键词 3/4: ['风机阴影', '细长结构', '误检']",19.9188,646,
+61,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结误检原因：工业区金属屋顶产生镜面反射，光学分支将其误判为水体。,"[""金属屋顶"", ""镜面反射"", ""水体误判""]",工业区金属屋顶的镜面反射被光学遥感系统错误识别为水体，导致误检。,True,0.6667,"命中关键词 2/3: ['金属屋顶', '镜面反射']",18.9159,660,
+60,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结漏检原因：洪涝区域反射变化剧烈，模型训练域与测试域差异大，出现域偏移漏检。,"[""反射变化"", ""域差异"", ""域偏移"", ""漏检""]",漏检原因：洪涝区域反射变化剧烈，导致模型训练域与测试域差异大，从而出现域偏移漏检。,True,1.0,"命中关键词 4/4: ['反射变化', '域差异', '域偏移', '漏检']",30.2162,1042,
+64,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结漏检原因：多源配准偏差造成目标位置错位，融合后置信度下降。,"[""配准偏差"", ""位置错位"", ""置信度下降"", ""漏检""]",漏检原因主要是多源配准偏差导致目标位置错位，从而在融合后降低了置信度。,True,0.75,"命中关键词 3/4: ['配准偏差', '位置错位', '漏检']",17.8624,620,
+62,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结漏检原因：桥梁与河岸边界重叠，分割先验不稳定导致桥梁局部漏检。,"[""边界重叠"", ""分割先验不稳定"", ""桥梁漏检""]",漏检原因：桥梁与河岸边界重叠，分割先验不稳定导致桥梁局部漏检。,True,0.6667,"命中关键词 2/3: ['边界重叠', '分割先验不稳定']",33.4029,1132,
+63,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结误检原因：集装箱排列规则与建筑窗格纹理相似，模型在港区边缘误检建筑为堆场。,"[""纹理相似"", ""港区边缘"", ""建筑误检"", ""堆场""]",误检原因在于集装箱排列规则与建筑窗格纹理相似，导致模型在港区边缘将建筑误判为堆场。,True,0.75,"命中关键词 3/4: ['纹理相似', '港区边缘', '堆场']",29.4988,1000,
+65,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结误检原因：海浪纹理在高分辨率光学图像中呈细长亮带，易被误判为小船。,"[""海浪纹理"", ""细长亮带"", ""小船误判""]",海浪纹理在高分辨率光学图像中呈现为细长亮带，其视觉特征与小型船只相似，因此容易导致误判为小船。,True,0.6667,"命中关键词 2/3: ['海浪纹理', '细长亮带']",17.3027,598,
+66,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结漏检原因：SAR去噪过强导致弱散射目标被平滑，检测头无法响应。,"[""去噪过强"", ""弱散射目标"", ""平滑"", ""无法响应""]",漏检原因是SAR去噪过程过于强烈，导致弱散射目标被平滑消失，从而使检测头无法有效响应和识别这些目标。,True,0.5,"命中关键词 2/4: ['弱散射目标', '平滑']",15.6144,531,
+67,误检漏检分析,summary,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,请总结误检原因：训练集中机场样本占比高，模型对跑道类别先验过强，迁移到公路场景误检增加。,"[""样本占比高"", ""先验过强"", ""迁移场景"", ""误检增加""]",误检原因：训练集中机场样本占比高，导致模型对跑道类别先验过强，在迁移到公路场景时误检增加。,True,0.75,"命中关键词 3/4: ['样本占比高', '先验过强', '误检增加']",20.94,719,
+68,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=船舶，置信度=0.86，主模态=SAR，风险等级=高，bbox:xmin=34,ymin=52,xmax=128,ymax=116。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""船舶"", ""confidence"": 0.86, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 34, ""ymin"": 52, ""xmax"": 128, ""ymax"": 116}","{
+  ""target_type"": ""船舶"",
+  ""confidence"": 0.86,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 34,
+  ""ymin"": 52,
+  ""xmax"": 128,
+  ""ymax"": 116
+}",True,1.0,JSON 字段全部匹配,15.3703,593,
+69,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=油罐，置信度=0.78，主模态=光学，风险等级=中，bbox:xmin=60,ymin=40,xmax=148,ymax=132。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""油罐"", ""confidence"": 0.78, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 60, ""ymin"": 40, ""xmax"": 148, ""ymax"": 132}","{
+  ""target_type"": ""油罐"",
+  ""confidence"": 0.78,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 60,
+  ""ymin"": 40,
+  ""xmax"": 148,
+  ""ymax"": 132
+}",True,1.0,JSON 字段全部匹配,18.7117,719,
+71,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=桥梁，置信度=0.74，主模态=SAR，风险等级=中，bbox:xmin=90,ymin=66,xmax=236,ymax=126。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""桥梁"", ""confidence"": 0.74, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 90, ""ymin"": 66, ""xmax"": 236, ""ymax"": 126}","{
+  ""target_type"": ""桥梁"",
+  ""confidence"": 0.74,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 90,
+  ""ymin"": 66,
+  ""xmax"": 236,
+  ""ymax"": 126
+}",True,1.0,JSON 字段全部匹配,18.8931,737,
+70,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=跑道，置信度=0.81，主模态=光学，风险等级=中，bbox:xmin=20,ymin=75,xmax=220,ymax=145。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""跑道"", ""confidence"": 0.81, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 20, ""ymin"": 75, ""xmax"": 220, ""ymax"": 145}","{
+  ""target_type"": ""跑道"",
+  ""confidence"": 0.81,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 20,
+  ""ymin"": 75,
+  ""xmax"": 220,
+  ""ymax"": 145
+}",True,1.0,JSON 字段全部匹配,28.3167,1039,
+72,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=飞机，置信度=0.88，主模态=光学，风险等级=高，bbox:xmin=45,ymin=38,xmax=132,ymax=98。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""飞机"", ""confidence"": 0.88, ""modality_source"": ""光学"", ""risk_level"": ""高"", ""xmin"": 45, ""ymin"": 38, ""xmax"": 132, ""ymax"": 98}","{
+  ""target_type"": ""飞机"",
+  ""confidence"": 0.88,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""高"",
+  ""xmin"": 45,
+  ""ymin"": 38,
+  ""xmax"": 132,
+  ""ymax"": 98
+}",True,1.0,JSON 字段全部匹配,21.9454,831,
+73,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=港口，置信度=0.83，主模态=融合，风险等级=高，bbox:xmin=16,ymin=22,xmax=248,ymax=164。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""港口"", ""confidence"": 0.83, ""modality_source"": ""融合"", ""risk_level"": ""高"", ""xmin"": 16, ""ymin"": 22, ""xmax"": 248, ""ymax"": 164}","{""target_type"":""港口"",""confidence"":0.83,""modality_source"":""融合"",""risk_level"":""高"",""xmin"":16,""ymin"":22,""xmax"":248,""ymax"":164}",True,1.0,JSON 字段全部匹配,20.8797,783,
+74,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=居民区，置信度=0.69，主模态=融合，风险等级=低，bbox:xmin=26,ymin=30,xmax=210,ymax=180。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""居民区"", ""confidence"": 0.69, ""modality_source"": ""融合"", ""risk_level"": ""低"", ""xmin"": 26, ""ymin"": 30, ""xmax"": 210, ""ymax"": 180}","{
+  ""target_type"": ""居民区"",
+  ""confidence"": 0.69,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""低"",
+  ""xmin"": 26,
+  ""ymin"": 30,
+  ""xmax"": 210,
+  ""ymax"": 180
+}",True,1.0,JSON 字段全部匹配,16.3515,628,
+75,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=集装箱堆场，置信度=0.77，主模态=SAR，风险等级=中，bbox:xmin=55,ymin=48,xmax=205,ymax=158。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""集装箱堆场"", ""confidence"": 0.77, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 55, ""ymin"": 48, ""xmax"": 205, ""ymax"": 158}","{
+  ""target_type"": ""集装箱堆场"",
+  ""confidence"": 0.77,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 55,
+  ""ymin"": 48,
+  ""xmax"": 205,
+  ""ymax"": 158
+}",True,1.0,JSON 字段全部匹配,19.955,762,
+76,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=风机，置信度=0.72，主模态=融合，风险等级=中，bbox:xmin=102,ymin=44,xmax=154,ymax=112。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""风机"", ""confidence"": 0.72, ""modality_source"": ""融合"", ""risk_level"": ""中"", ""xmin"": 102, ""ymin"": 44, ""xmax"": 154, ""ymax"": 112}","{
+  ""target_type"": ""风机"",
+  ""confidence"": 0.72,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""中"",
+  ""xmin"": 102,
+  ""ymin"": 44,
+  ""xmax"": 154,
+  ""ymax"": 112
+}",True,1.0,JSON 字段全部匹配,18.615,690,
+77,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=工业区，置信度=0.84，主模态=SAR，风险等级=高，bbox:xmin=30,ymin=36,xmax=260,ymax=190。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""工业区"", ""confidence"": 0.84, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 30, ""ymin"": 36, ""xmax"": 260, ""ymax"": 190}","{
+  ""target_type"": ""工业区"",
+  ""confidence"": 0.84,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 30,
+  ""ymin"": 36,
+  ""xmax"": 260,
+  ""ymax"": 190
+}",True,1.0,JSON 字段全部匹配,18.634,713,
+78,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=农田，置信度=0.71，主模态=光学，风险等级=低，bbox:xmin=12,ymin=28,xmax=232,ymax=196。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""农田"", ""confidence"": 0.71, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 12, ""ymin"": 28, ""xmax"": 232, ""ymax"": 196}","{
+  ""target_type"": ""农田"",
+  ""confidence"": 0.71,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""低"",
+  ""xmin"": 12,
+  ""ymin"": 28,
+  ""xmax"": 232,
+  ""ymax"": 196
+}",True,1.0,JSON 字段全部匹配,17.6187,669,
+80,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=油罐，置信度=0.75，主模态=光学，风险等级=低，bbox:xmin=68,ymin=46,xmax=156,ymax=136。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""油罐"", ""confidence"": 0.75, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 68, ""ymin"": 46, ""xmax"": 156, ""ymax"": 136}","{
+  ""target_type"": ""油罐"",
+  ""confidence"": 0.75,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""低"",
+  ""xmin"": 68,
+  ""ymin"": 46,
+  ""xmax"": 156,
+  ""ymax"": 136
+}",True,1.0,JSON 字段全部匹配,17.0661,677,
+79,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=船舶，置信度=0.79，主模态=SAR，风险等级=中，bbox:xmin=40,ymin=58,xmax=122,ymax=112。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""船舶"", ""confidence"": 0.79, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 40, ""ymin"": 58, ""xmax"": 122, ""ymax"": 112}","{
+  ""target_type"": ""船舶"",
+  ""confidence"": 0.79,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 40,
+  ""ymin"": 58,
+  ""xmax"": 122,
+  ""ymax"": 112
+}",True,1.0,JSON 字段全部匹配,23.5527,884,
+81,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=跑道，置信度=0.80，主模态=光学，风险等级=中，bbox:xmin=24,ymin=80,xmax=226,ymax=150。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""跑道"", ""confidence"": 0.8, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 24, ""ymin"": 80, ""xmax"": 226, ""ymax"": 150}","{
+  ""target_type"": ""跑道"",
+  ""confidence"": 0.80,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 24,
+  ""ymin"": 80,
+  ""xmax"": 226,
+  ""ymax"": 150
+}",True,1.0,JSON 字段全部匹配,23.3358,858,
+82,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=桥梁，置信度=0.76，主模态=SAR，风险等级=中，bbox:xmin=95,ymin=70,xmax=242,ymax=130。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""桥梁"", ""confidence"": 0.76, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 95, ""ymin"": 70, ""xmax"": 242, ""ymax"": 130}","{
+  ""target_type"": ""桥梁"",
+  ""confidence"": 0.76,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 95,
+  ""ymin"": 70,
+  ""xmax"": 242,
+  ""ymax"": 130
+}",True,1.0,JSON 字段全部匹配,18.8433,717,
+83,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=飞机，置信度=0.89，主模态=光学，风险等级=高，bbox:xmin=48,ymin=42,xmax=136,ymax=102。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""飞机"", ""confidence"": 0.89, ""modality_source"": ""光学"", ""risk_level"": ""高"", ""xmin"": 48, ""ymin"": 42, ""xmax"": 136, ""ymax"": 102}","{
+  ""target_type"": ""飞机"",
+  ""confidence"": 0.89,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""高"",
+  ""xmin"": 48,
+  ""ymin"": 42,
+  ""xmax"": 136,
+  ""ymax"": 102
+}",True,1.0,JSON 字段全部匹配,18.5839,690,
+84,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=港口，置信度=0.82，主模态=融合，风险等级=高，bbox:xmin=18,ymin=26,xmax=252,ymax=168。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""港口"", ""confidence"": 0.82, ""modality_source"": ""融合"", ""risk_level"": ""高"", ""xmin"": 18, ""ymin"": 26, ""xmax"": 252, ""ymax"": 168}","{
+  ""target_type"": ""港口"",
+  ""confidence"": 0.82,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""高"",
+  ""xmin"": 18,
+  ""ymin"": 26,
+  ""xmax"": 252,
+  ""ymax"": 168
+}",True,1.0,JSON 字段全部匹配,17.0625,640,
+85,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=居民区，置信度=0.68，主模态=融合，风险等级=低，bbox:xmin=30,ymin=34,xmax=214,ymax=184。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""居民区"", ""confidence"": 0.68, ""modality_source"": ""融合"", ""risk_level"": ""低"", ""xmin"": 30, ""ymin"": 34, ""xmax"": 214, ""ymax"": 184}","{
+  ""target_type"": ""居民区"",
+  ""confidence"": 0.68,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""低"",
+  ""xmin"": 30,
+  ""ymin"": 34,
+  ""xmax"": 214,
+  ""ymax"": 184
+}",True,1.0,JSON 字段全部匹配,18.6264,698,
+86,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=集装箱堆场，置信度=0.78，主模态=SAR，风险等级=中，bbox:xmin=58,ymin=50,xmax=208,ymax=160。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""集装箱堆场"", ""confidence"": 0.78, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 58, ""ymin"": 50, ""xmax"": 208, ""ymax"": 160}","{
+  ""target_type"": ""集装箱堆场"",
+  ""confidence"": 0.78,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 58,
+  ""ymin"": 50,
+  ""xmax"": 208,
+  ""ymax"": 160
+}",True,1.0,JSON 字段全部匹配,17.6026,661,
+87,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=风机，置信度=0.73，主模态=融合，风险等级=中，bbox:xmin=106,ymin=46,xmax=158,ymax=114。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""风机"", ""confidence"": 0.73, ""modality_source"": ""融合"", ""risk_level"": ""中"", ""xmin"": 106, ""ymin"": 46, ""xmax"": 158, ""ymax"": 114}","{
+  ""target_type"": ""风机"",
+  ""confidence"": 0.73,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""中"",
+  ""xmin"": 106,
+  ""ymin"": 46,
+  ""xmax"": 158,
+  ""ymax"": 114
+}",True,1.0,JSON 字段全部匹配,18.1847,663,
+89,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=农田，置信度=0.70，主模态=光学，风险等级=低，bbox:xmin=14,ymin=30,xmax=236,ymax=200。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""农田"", ""confidence"": 0.7, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 14, ""ymin"": 30, ""xmax"": 236, ""ymax"": 200}","{
+  ""target_type"": ""农田"",
+  ""confidence"": 0.70,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""低"",
+  ""xmin"": 14,
+  ""ymin"": 30,
+  ""xmax"": 236,
+  ""ymax"": 200
+}",True,1.0,JSON 字段全部匹配,20.234,766,
+88,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=工业区，置信度=0.85，主模态=SAR，风险等级=高，bbox:xmin=34,ymin=40,xmax=264,ymax=194。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""工业区"", ""confidence"": 0.85, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 34, ""ymin"": 40, ""xmax"": 264, ""ymax"": 194}","{
+  ""target_type"": ""工业区"",
+  ""confidence"": 0.85,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 34,
+  ""ymin"": 40,
+  ""xmax"": 264,
+  ""ymax"": 194
+}",True,1.0,JSON 字段全部匹配,23.9626,886,
+90,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=船舶，置信度=0.87，主模态=SAR，风险等级=高，bbox:xmin=44,ymin=60,xmax=126,ymax=114。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""船舶"", ""confidence"": 0.87, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 44, ""ymin"": 60, ""xmax"": 126, ""ymax"": 114}","{
+  ""target_type"": ""船舶"",
+  ""confidence"": 0.87,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 44,
+  ""ymin"": 60,
+  ""xmax"": 126,
+  ""ymax"": 114
+}",True,1.0,JSON 字段全部匹配,18.6208,690,
+92,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=跑道，置信度=0.82，主模态=光学，风险等级=中，bbox:xmin=28,ymin=84,xmax=230,ymax=154。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""跑道"", ""confidence"": 0.82, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 28, ""ymin"": 84, ""xmax"": 230, ""ymax"": 154}","{
+  ""target_type"": ""跑道"",
+  ""confidence"": 0.82,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 28,
+  ""ymin"": 84,
+  ""xmax"": 230,
+  ""ymax"": 154
+}",True,1.0,JSON 字段全部匹配,19.335,717,
+91,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=油罐，置信度=0.79，主模态=光学，风险等级=中，bbox:xmin=72,ymin=48,xmax=160,ymax=138。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""油罐"", ""confidence"": 0.79, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 72, ""ymin"": 48, ""xmax"": 160, ""ymax"": 138}","{
+  ""target_type"": ""油罐"",
+  ""confidence"": 0.79,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 72,
+  ""ymin"": 48,
+  ""xmax"": 160,
+  ""ymax"": 138
+}",True,1.0,JSON 字段全部匹配,25.4081,934,
+94,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=飞机，置信度=0.9，主模态=光学，风险等级=高，bbox:xmin=52,ymin=44,xmax=140,ymax=104。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""飞机"", ""confidence"": 0.9, ""modality_source"": ""光学"", ""risk_level"": ""高"", ""xmin"": 52, ""ymin"": 44, ""xmax"": 140, ""ymax"": 104}","{
+  ""target_type"": ""飞机"",
+  ""confidence"": 0.9,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""高"",
+  ""xmin"": 52,
+  ""ymin"": 44,
+  ""xmax"": 140,
+  ""ymax"": 104
+}",True,1.0,JSON 字段全部匹配,14.1734,546,
+93,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=桥梁，置信度=0.77，主模态=SAR，风险等级=中，bbox:xmin=98,ymin=72,xmax=246,ymax=132。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""桥梁"", ""confidence"": 0.77, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 98, ""ymin"": 72, ""xmax"": 246, ""ymax"": 132}","{
+  ""target_type"": ""桥梁"",
+  ""confidence"": 0.77,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 98,
+  ""ymin"": 72,
+  ""xmax"": 246,
+  ""ymax"": 132
+}",True,1.0,JSON 字段全部匹配,31.5066,1134,
+95,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=港口，置信度=0.84，主模态=融合，风险等级=高，bbox:xmin=22,ymin=28,xmax=256,ymax=170。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""港口"", ""confidence"": 0.84, ""modality_source"": ""融合"", ""risk_level"": ""高"", ""xmin"": 22, ""ymin"": 28, ""xmax"": 256, ""ymax"": 170}","{
+  ""target_type"": ""港口"",
+  ""confidence"": 0.84,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""高"",
+  ""xmin"": 22,
+  ""ymin"": 28,
+  ""xmax"": 256,
+  ""ymax"": 170
+}",True,1.0,JSON 字段全部匹配,17.8597,667,
+97,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=集装箱堆场，置信度=0.79，主模态=SAR，风险等级=中，bbox:xmin=62,ymin=52,xmax=212,ymax=162。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""集装箱堆场"", ""confidence"": 0.79, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 62, ""ymin"": 52, ""xmax"": 212, ""ymax"": 162}","{
+  ""target_type"": ""集装箱堆场"",
+  ""confidence"": 0.79,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 62,
+  ""ymin"": 52,
+  ""xmax"": 212,
+  ""ymax"": 162
+}",True,1.0,JSON 字段全部匹配,20.4286,747,
+96,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=居民区，置信度=0.67，主模态=融合，风险等级=低，bbox:xmin=34,ymin=36,xmax=218,ymax=186。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""居民区"", ""confidence"": 0.67, ""modality_source"": ""融合"", ""risk_level"": ""低"", ""xmin"": 34, ""ymin"": 36, ""xmax"": 218, ""ymax"": 186}","{""target_type"": ""居民区"", ""confidence"": 0.67, ""modality_source"": ""融合"", ""risk_level"": ""低"", ""xmin"": 34, ""ymin"": 36, ""xmax"": 218, ""ymax"": 186}",True,1.0,JSON 字段全部匹配,24.2524,865,
+98,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=风机，置信度=0.74，主模态=融合，风险等级=中，bbox:xmin=110,ymin=48,xmax=162,ymax=116。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""风机"", ""confidence"": 0.74, ""modality_source"": ""融合"", ""risk_level"": ""中"", ""xmin"": 110, ""ymin"": 48, ""xmax"": 162, ""ymax"": 116}","{
+  ""target_type"": ""风机"",
+  ""confidence"": 0.74,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""中"",
+  ""xmin"": 110,
+  ""ymin"": 48,
+  ""xmax"": 162,
+  ""ymax"": 116
+}",True,1.0,JSON 字段全部匹配,23.4867,856,
+99,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=工业区，置信度=0.86，主模态=SAR，风险等级=高，bbox:xmin=38,ymin=42,xmax=268,ymax=196。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""工业区"", ""confidence"": 0.86, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 38, ""ymin"": 42, ""xmax"": 268, ""ymax"": 196}","{
+  ""target_type"": ""工业区"",
+  ""confidence"": 0.86,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 38,
+  ""ymin"": 42,
+  ""xmax"": 268,
+  ""ymax"": 196
+}",True,1.0,JSON 字段全部匹配,13.4589,526,
+100,检测结果结构化抽取,json,candidate_ab,platform_2,,deepseek-reasoner,deepseek-reasoner,"请输出JSON：目标类型=农田，置信度=0.72，主模态=光学，风险等级=低，bbox:xmin=18,ymin=32,xmax=240,ymax=202。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""农田"", ""confidence"": 0.72, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 18, ""ymin"": 32, ""xmax"": 240, ""ymax"": 202}","{
+  ""target_type"": ""农田"",
+  ""confidence"": 0.72,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""低"",
+  ""xmin"": 18,
+  ""ymin"": 32,
+  ""xmax"": 240,
+  ""ymax"": 202
+}",True,1.0,JSON 字段全部匹配,18.5807,667,
+1,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像中在港口近岸出现细长高反射目标，SAR同位置有强散射并伴随尾迹。请判断目标类别，只输出类别。,"""船舶""",船舶,True,1.0,命中参考答案,35.3826,2062,
+2,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像显示长直深色条带并伴随平行滑行道结构，SAR对应区域呈规则长条散射。请判断目标类别，只输出类别。,"""跑道""",机场,True,0.0,未命中参考答案,34.0054,1840,
+3,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像中多个圆形白亮目标规则成组分布，SAR同位置呈稳定高散射点簇。请判断目标类别，只输出类别。,"""油罐""",,False,0.0,调用失败，无法评分,60.1083,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+5,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像中可见多架机体停放于停机坪，SAR在机体位置反射增强。请判断目标类别，只输出类别。,"""飞机""",飞机,True,1.0,命中参考答案,52.5739,3062,
+4,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像显示密集长方形建筑和堆场，SAR纹理复杂且散射强度高。请判断场景主类别，只输出类别。,"""港口""",,False,0.0,调用失败，无法评分,60.0879,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+7,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像显示规则网格田块，SAR纹理均匀且边界平直。请判断场景类别，只输出类别。,"""农田""",农田,True,1.0,命中参考答案,22.4518,1226,
+6,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像中桥面横跨河道，SAR在河道上方出现连续线状强散射。请判断目标类别，只输出类别。,"""桥梁""",桥梁,True,1.0,命中参考答案,43.0815,2467,
+8,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像中出现成排白色塔基点列，SAR对应位置线状高散射明显。请判断目标类别，只输出类别。,"""风机""",,False,0.0,调用失败，无法评分,60.1098,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+10,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像中可见列车编组与轨道线，SAR中铁轨两侧线状散射连续。请判断目标类别，只输出类别。,"""列车""",列车,True,1.0,命中参考答案,44.0054,2046,
+9,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像出现大面积深色水体，SAR水体区域显著低散射。请判断场景类别，只输出类别。,"""水体""",水体,True,1.0,命中参考答案,45.7246,2266,
+13,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,任务区域长期多云且需快速发现海面移动目标。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,15.3356,815,
+11,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像中多排集装箱堆垛明显，SAR在堆垛边缘出现高散射。请判断目标类别，只输出类别。,"""集装箱堆场""",集装箱,True,0.0,未命中参考答案,30.9363,1908,
+14,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,白天晴朗且目标边界精细提取优先。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,13.4908,691,
+12,多模态目标判定,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,光学图像显示大片规则厂房并伴随烟囱，SAR中建筑边缘散射集中。请判断场景类别，只输出类别。,"""工业区""",工业区,True,1.0,命中参考答案,32.0673,1725,
+15,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,夜间监测热异常目标，需补充温度线索。优先使用哪种模态？只输出 红外 或 光学。,"""红外""",红外,True,1.0,命中参考答案,9.9985,572,
+16,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,洪涝应急评估道路可通行性，云层较厚。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,10.4768,682,
+17,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,机场跑道裂缝识别任务，需高纹理细节。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,9.5307,586,
+19,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,目标细粒度分类需要颜色和纹理信息。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,10.4606,599,
+18,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,山地阴影区域光学对比度低，目标检出稳定性优先。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,12.9479,789,
+20,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,台风后港区应急监测，要求全天候和抗云雨。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,10.7127,643,
+21,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,夜间城市热源定位任务。优先使用哪种模态？只输出 红外 或 光学。,"""红外""",红外,True,1.0,命中参考答案,7.9698,525,
+23,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,海上雾天船舶检测，需要稳定回波。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,11.0439,704,
+22,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,油罐边界高精度描绘，天气条件好。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,13.7042,770,
+24,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,目标检测要求不受昼夜影响并保持连续监测。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,11.4076,601,
+25,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,农田作物纹理和颜色差异识别任务。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,14.4937,836,
+27,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,地物边缘精细提取任务，且天空晴朗。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,11.5691,631,
+26,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,低照度河道目标监测，需要稳定检测小船。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,21.0212,1253,
+28,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,云雨天气下持续监测关键基础设施。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,8.9319,605,
+29,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,目标是城市道路车辆精细识别并区分颜色。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,11.5523,680,
+30,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,灾后第一时间评估，光学受云层遮挡明显。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,9.8913,644,
+31,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,任务重点是夜间热源异常探测。优先使用哪种模态？只输出 红外 或 光学。,"""红外""",红外,True,1.0,命中参考答案,13.1316,770,
+33,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,任务重点是全天候船舶巡检，不受云雾影响。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,8.8565,558,
+32,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,任务重点是建筑屋顶纹理与颜色细节分辨。优先使用哪种模态？只输出 光学 或 SAR。,"""光学""",光学,True,1.0,命中参考答案,16.5344,993,
+34,多模态策略决策,qa,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,任务要求在阴雨条件下持续输出稳定结果。优先使用哪种模态？只输出 光学 或 SAR。,"""SAR""",SAR,True,1.0,命中参考答案,14.1924,909,
+35,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：光学受薄云影响边界模糊，SAR显示目标结构清晰；红外在夜间仍有热异常响应，提示目标处于活动状态。,"[""薄云影响"", ""SAR清晰"", ""红外热异常"", ""活动状态""]",,False,0.0,调用失败，无法评分,60.1184,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+36,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：港口区域光学可见堆场轮廓，SAR突出金属强散射，融合后船舶与堆场区分更稳定。,"[""港口"", ""光学轮廓"", ""SAR强散射"", ""区分稳定""]",,False,0.0,调用失败，无法评分,60.099,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+37,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：山区阴影导致光学漏检道路段，SAR补偿阴影区域信息，召回率提高但岩石误检略增。,"[""阴影漏检"", ""SAR补偿"", ""召回率提高"", ""岩石误检""]",,False,0.0,调用失败，无法评分,60.093,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+38,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：晴空下光学可精细识别跑道边缘，雨天SAR保持稳定，双模态切换后时序连续性增强。,"[""光学精细"", ""SAR稳定"", ""双模态切换"", ""时序连续""]",,False,0.0,调用失败，无法评分,60.1049,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+39,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：油罐场景中光学易分辨圆形边界，SAR对金属材质响应明显，融合后置信度更高。,"[""油罐"", ""圆形边界"", ""材质响应"", ""置信度提高""]",,False,0.0,调用失败，无法评分,60.1008,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+40,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：洪涝期间光学受云层和浑水影响，SAR仍可识别淹没道路，融合后灾情定位效率提升。,"[""洪涝"", ""云层影响"", ""SAR识别"", ""定位效率""]",,False,0.0,调用失败，无法评分,60.1063,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+41,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：夜间监测中红外提供热源线索，SAR提供结构轮廓，光学缺失时仍可完成关键检测。,"[""夜间监测"", ""红外热源"", ""SAR轮廓"", ""光学缺失可检测""]",,False,0.0,调用失败，无法评分,60.0956,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+42,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：城市高层区光学出现遮挡，SAR存在叠掩噪声，通过联合约束后建筑检测稳定性提升。,"[""遮挡"", ""叠掩噪声"", ""联合约束"", ""稳定性提升""]",,False,0.0,调用失败，无法评分,60.1412,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+43,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：农田场景光学区分作物纹理，SAR体现含水量差异，融合后地块边界判定更准确。,"[""作物纹理"", ""含水量差异"", ""融合"", ""边界准确""]",,False,0.0,调用失败，无法评分,60.1078,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+44,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：海上风浪导致光学纹理混乱，SAR尾迹线索明显，融合后船舶检出率提升。,"[""风浪"", ""光学混乱"", ""SAR尾迹"", ""检出率提升""]",,False,0.0,调用失败，无法评分,60.0988,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+45,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：机场周边地物复杂，光学对机体形状敏感，SAR对停机坪反射明显，联合后误检降低。,"[""机场"", ""机体形状"", ""停机坪反射"", ""误检降低""]",,False,0.0,调用失败，无法评分,60.0927,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+46,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：港区夜间光学信号弱，红外与SAR信息补充后，可实现全天候船舶连续监测。,"[""港区夜间"", ""光学信号弱"", ""红外补充"", ""SAR补充"", ""连续监测""]",,False,0.0,调用失败，无法评分,60.0975,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+47,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：山地道路在光学中被树荫遮挡，SAR可见线状结构但噪点偏多，融合兼顾召回与精度。,"[""树荫遮挡"", ""线状结构"", ""噪点偏多"", ""召回"", ""精度""]",,False,0.0,调用失败，无法评分,60.1499,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+48,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：工业区烟雾影响光学可见度，SAR仍能识别厂房轮廓，融合后关键设施定位更稳健。,"[""烟雾影响"", ""可见度降低"", ""SAR轮廓"", ""定位稳健""]",,False,0.0,调用失败，无法评分,60.096,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+49,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：沙漠背景下光学对比度低，SAR突出人造结构散射，跨模态融合显著减少漏检。,"[""沙漠背景"", ""低对比"", ""人造结构散射"", ""减少漏检""]",,False,0.0,调用失败，无法评分,60.093,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+50,多模态融合总结,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结：云雨天气光学时常不可用，SAR保持高可用，系统通过模态自适应切换保障稳定输出。,"[""云雨天气"", ""光学不可用"", ""SAR高可用"", ""自适应切换"", ""稳定输出""]",,False,0.0,调用失败，无法评分,60.0928,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+51,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结误检原因：海面高亮反光与小型船舶外观相似，导致光学分支误检增加；SAR可部分抑制。,"[""海面反光"", ""外观相似"", ""光学误检"", ""SAR抑制""]",,False,0.0,调用失败，无法评分,60.0884,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+52,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结漏检原因：厚云覆盖使光学目标缺失，SAR分辨率不足导致小目标检出率下降。,"[""厚云覆盖"", ""光学缺失"", ""分辨率不足"", ""小目标漏检""]",,False,0.0,调用失败，无法评分,60.0908,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+53,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结误检原因：城市高层密集区产生SAR叠掩与旁瓣，建筑边缘被误判为线状目标。,"[""高层密集"", ""叠掩"", ""旁瓣"", ""线状误判""]",,False,0.0,调用失败，无法评分,60.1104,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+54,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结漏检原因：山地阴影使道路纹理不连续，光学分支漏检路段，融合权重偏置未及时校正。,"[""山地阴影"", ""纹理不连续"", ""光学漏检"", ""权重偏置""]",,False,0.0,调用失败，无法评分,60.0951,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+55,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结误检原因：港区起重机与船舶在SAR中均呈强散射，类别边界不清导致误检。,"[""起重机"", ""强散射"", ""类别边界不清"", ""误检""]",,False,0.0,调用失败，无法评分,60.114,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+56,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结漏检原因：目标尺寸过小且背景杂波强，NMS阈值设置偏高导致目标被抑制。,"[""小目标"", ""背景杂波"", ""NMS阈值偏高"", ""目标被抑制""]",,False,0.0,调用失败，无法评分,60.1067,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+57,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结误检原因：机场附近道路标线在光学中与跑道纹理相似，模型将局部区域误判为跑道。,"[""道路标线"", ""纹理相似"", ""跑道误判""]",,False,0.0,调用失败，无法评分,60.0918,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+58,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结漏检原因：夜间光学噪声增大，红外分辨率较低，导致细粒度目标边界丢失。,"[""夜间噪声"", ""红外分辨率低"", ""边界丢失"", ""漏检""]",,False,0.0,调用失败，无法评分,60.0939,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+59,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结误检原因：风机阴影在光学中形成细长结构，易与道路目标混淆。,"[""风机阴影"", ""细长结构"", ""道路混淆"", ""误检""]",,False,0.0,调用失败，无法评分,60.1048,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+60,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结漏检原因：洪涝区域反射变化剧烈，模型训练域与测试域差异大，出现域偏移漏检。,"[""反射变化"", ""域差异"", ""域偏移"", ""漏检""]",,False,0.0,调用失败，无法评分,60.0929,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+61,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结误检原因：工业区金属屋顶产生镜面反射，光学分支将其误判为水体。,"[""金属屋顶"", ""镜面反射"", ""水体误判""]",,False,0.0,调用失败，无法评分,60.0943,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+62,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结漏检原因：桥梁与河岸边界重叠，分割先验不稳定导致桥梁局部漏检。,"[""边界重叠"", ""分割先验不稳定"", ""桥梁漏检""]",,False,0.0,调用失败，无法评分,60.101,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+63,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结误检原因：集装箱排列规则与建筑窗格纹理相似，模型在港区边缘误检建筑为堆场。,"[""纹理相似"", ""港区边缘"", ""建筑误检"", ""堆场""]",,False,0.0,调用失败，无法评分,60.1057,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+64,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结漏检原因：多源配准偏差造成目标位置错位，融合后置信度下降。,"[""配准偏差"", ""位置错位"", ""置信度下降"", ""漏检""]",,False,0.0,调用失败，无法评分,60.0911,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+65,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结误检原因：海浪纹理在高分辨率光学图像中呈细长亮带，易被误判为小船。,"[""海浪纹理"", ""细长亮带"", ""小船误判""]",,False,0.0,调用失败，无法评分,60.1087,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+66,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结漏检原因：SAR去噪过强导致弱散射目标被平滑，检测头无法响应。,"[""去噪过强"", ""弱散射目标"", ""平滑"", ""无法响应""]",,False,0.0,调用失败，无法评分,60.0886,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+67,误检漏检分析,summary,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,请总结误检原因：训练集中机场样本占比高，模型对跑道类别先验过强，迁移到公路场景误检增加。,"[""样本占比高"", ""先验过强"", ""迁移场景"", ""误检增加""]",,False,0.0,调用失败，无法评分,60.101,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+69,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=油罐，置信度=0.78，主模态=光学，风险等级=中，bbox:xmin=60,ymin=40,xmax=148,ymax=132。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""油罐"", ""confidence"": 0.78, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 60, ""ymin"": 40, ""xmax"": 148, ""ymax"": 132}","{
+  ""target_type"": ""油罐"",
+  ""confidence"": 0.78,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 60,
+  ""ymin"": 40,
+  ""xmax"": 148,
+  ""ymax"": 132
+}",True,1.0,JSON 字段全部匹配,34.7695,2293,
+70,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=跑道，置信度=0.81，主模态=光学，风险等级=中，bbox:xmin=20,ymin=75,xmax=220,ymax=145。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""跑道"", ""confidence"": 0.81, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 20, ""ymin"": 75, ""xmax"": 220, ""ymax"": 145}","{
+  ""target_type"": ""跑道"",
+  ""confidence"": 0.81,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 20,
+  ""ymin"": 75,
+  ""xmax"": 220,
+  ""ymax"": 145
+}",True,1.0,JSON 字段全部匹配,47.4276,2480,
+68,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=船舶，置信度=0.86，主模态=SAR，风险等级=高，bbox:xmin=34,ymin=52,xmax=128,ymax=116。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""船舶"", ""confidence"": 0.86, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 34, ""ymin"": 52, ""xmax"": 128, ""ymax"": 116}",,False,0.0,调用失败，无法评分,60.1029,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+71,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=桥梁，置信度=0.74，主模态=SAR，风险等级=中，bbox:xmin=90,ymin=66,xmax=236,ymax=126。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""桥梁"", ""confidence"": 0.74, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 90, ""ymin"": 66, ""xmax"": 236, ""ymax"": 126}","{
+  ""target_type"": ""桥梁"",
+  ""confidence"": 0.74,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 90,
+  ""ymin"": 66,
+  ""xmax"": 236,
+  ""ymax"": 126
+}",True,1.0,JSON 字段全部匹配,35.3991,2359,
+73,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=港口，置信度=0.83，主模态=融合，风险等级=高，bbox:xmin=16,ymin=22,xmax=248,ymax=164。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""港口"", ""confidence"": 0.83, ""modality_source"": ""融合"", ""risk_level"": ""高"", ""xmin"": 16, ""ymin"": 22, ""xmax"": 248, ""ymax"": 164}","{
+  ""target_type"": ""港口"",
+  ""confidence"": 0.83,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""高"",
+  ""xmin"": 16,
+  ""ymin"": 22,
+  ""xmax"": 248,
+  ""ymax"": 164
+}",True,1.0,JSON 字段全部匹配,22.3709,1389,
+72,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=飞机，置信度=0.88，主模态=光学，风险等级=高，bbox:xmin=45,ymin=38,xmax=132,ymax=98。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""飞机"", ""confidence"": 0.88, ""modality_source"": ""光学"", ""risk_level"": ""高"", ""xmin"": 45, ""ymin"": 38, ""xmax"": 132, ""ymax"": 98}","{
+  ""target_type"": ""飞机"",
+  ""confidence"": 0.88,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""高"",
+  ""xmin"": 45,
+  ""ymin"": 38,
+  ""xmax"": 132,
+  ""ymax"": 98
+}",True,1.0,JSON 字段全部匹配,43.1591,2656,
+75,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=集装箱堆场，置信度=0.77，主模态=SAR，风险等级=中，bbox:xmin=55,ymin=48,xmax=205,ymax=158。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""集装箱堆场"", ""confidence"": 0.77, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 55, ""ymin"": 48, ""xmax"": 205, ""ymax"": 158}","{
+  ""target_type"": ""集装箱堆场"",
+  ""confidence"": 0.77,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 55,
+  ""ymin"": 48,
+  ""xmax"": 205,
+  ""ymax"": 158
+}",True,1.0,JSON 字段全部匹配,38.6198,1980,
+74,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=居民区，置信度=0.69，主模态=融合，风险等级=低，bbox:xmin=26,ymin=30,xmax=210,ymax=180。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""居民区"", ""confidence"": 0.69, ""modality_source"": ""融合"", ""risk_level"": ""低"", ""xmin"": 26, ""ymin"": 30, ""xmax"": 210, ""ymax"": 180}",,False,0.0,调用失败，无法评分,60.0942,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+76,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=风机，置信度=0.72，主模态=融合，风险等级=中，bbox:xmin=102,ymin=44,xmax=154,ymax=112。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""风机"", ""confidence"": 0.72, ""modality_source"": ""融合"", ""risk_level"": ""中"", ""xmin"": 102, ""ymin"": 44, ""xmax"": 154, ""ymax"": 112}","{
+  ""target_type"": ""风机"",
+  ""confidence"": 0.72,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""中"",
+  ""xmin"": 102,
+  ""ymin"": 44,
+  ""xmax"": 154,
+  ""ymax"": 112
+}",True,1.0,JSON 字段全部匹配,39.0248,2053,
+78,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=农田，置信度=0.71，主模态=光学，风险等级=低，bbox:xmin=12,ymin=28,xmax=232,ymax=196。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""农田"", ""confidence"": 0.71, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 12, ""ymin"": 28, ""xmax"": 232, ""ymax"": 196}","{
+  ""target_type"": ""农田"",
+  ""confidence"": 0.71,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""低"",
+  ""xmin"": 12,
+  ""ymin"": 28,
+  ""xmax"": 232,
+  ""ymax"": 196
+}",True,1.0,JSON 字段全部匹配,19.0783,1440,
+77,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=工业区，置信度=0.84，主模态=SAR，风险等级=高，bbox:xmin=30,ymin=36,xmax=260,ymax=190。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""工业区"", ""confidence"": 0.84, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 30, ""ymin"": 36, ""xmax"": 260, ""ymax"": 190}","{
+  ""target_type"": ""工业区"",
+  ""confidence"": 0.84,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 30,
+  ""ymin"": 36,
+  ""xmax"": 260,
+  ""ymax"": 190
+}",True,1.0,JSON 字段全部匹配,47.7514,2892,
+79,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=船舶，置信度=0.79，主模态=SAR，风险等级=中，bbox:xmin=40,ymin=58,xmax=122,ymax=112。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""船舶"", ""confidence"": 0.79, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 40, ""ymin"": 58, ""xmax"": 122, ""ymax"": 112}","{
+  ""target_type"": ""船舶"",
+  ""confidence"": 0.79,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 40,
+  ""ymin"": 58,
+  ""xmax"": 122,
+  ""ymax"": 112
+}",True,1.0,JSON 字段全部匹配,47.7247,3072,
+80,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=油罐，置信度=0.75，主模态=光学，风险等级=低，bbox:xmin=68,ymin=46,xmax=156,ymax=136。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""油罐"", ""confidence"": 0.75, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 68, ""ymin"": 46, ""xmax"": 156, ""ymax"": 136}","{
+    ""target_type"": ""油罐"",
+    ""confidence"": 0.75,
+    ""modality_source"": ""光学"",
+    ""risk_level"": ""低"",
+    ""xmin"": 68,
+    ""ymin"": 46,
+    ""xmax"": 156,
+    ""ymax"": 136
+}",True,1.0,JSON 字段全部匹配,40.3575,2624,
+82,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=桥梁，置信度=0.76，主模态=SAR，风险等级=中，bbox:xmin=95,ymin=70,xmax=242,ymax=130。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""桥梁"", ""confidence"": 0.76, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 95, ""ymin"": 70, ""xmax"": 242, ""ymax"": 130}","{
+  ""target_type"": ""桥梁"",
+  ""confidence"": 0.76,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 95,
+  ""ymin"": 70,
+  ""xmax"": 242,
+  ""ymax"": 130
+}",True,1.0,JSON 字段全部匹配,23.0546,1497,
+81,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=跑道，置信度=0.80，主模态=光学，风险等级=中，bbox:xmin=24,ymin=80,xmax=226,ymax=150。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""跑道"", ""confidence"": 0.8, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 24, ""ymin"": 80, ""xmax"": 226, ""ymax"": 150}","{""target_type"": ""跑道"", ""confidence"": 0.8, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 24, ""ymin"": 80, ""xmax"": 226, ""ymax"": 150}",True,1.0,JSON 字段全部匹配,46.1132,2929,
+83,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=飞机，置信度=0.89，主模态=光学，风险等级=高，bbox:xmin=48,ymin=42,xmax=136,ymax=102。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""飞机"", ""confidence"": 0.89, ""modality_source"": ""光学"", ""risk_level"": ""高"", ""xmin"": 48, ""ymin"": 42, ""xmax"": 136, ""ymax"": 102}","{
+  ""target_type"": ""飞机"",
+  ""confidence"": 0.89,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""高"",
+  ""xmin"": 48,
+  ""ymin"": 42,
+  ""xmax"": 136,
+  ""ymax"": 102
+}",True,1.0,JSON 字段全部匹配,34.7434,2244,
+84,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=港口，置信度=0.82，主模态=融合，风险等级=高，bbox:xmin=18,ymin=26,xmax=252,ymax=168。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""港口"", ""confidence"": 0.82, ""modality_source"": ""融合"", ""risk_level"": ""高"", ""xmin"": 18, ""ymin"": 26, ""xmax"": 252, ""ymax"": 168}","{
+  ""target_type"": ""港口"",
+  ""confidence"": 0.82,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""高"",
+  ""xmin"": 18,
+  ""ymin"": 26,
+  ""xmax"": 252,
+  ""ymax"": 168
+}",True,1.0,JSON 字段全部匹配,33.02,2077,
+85,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=居民区，置信度=0.68，主模态=融合，风险等级=低，bbox:xmin=30,ymin=34,xmax=214,ymax=184。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""居民区"", ""confidence"": 0.68, ""modality_source"": ""融合"", ""risk_level"": ""低"", ""xmin"": 30, ""ymin"": 34, ""xmax"": 214, ""ymax"": 184}","{
+  ""target_type"": ""居民区"",
+  ""confidence"": 0.68,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""低"",
+  ""xmin"": 30,
+  ""ymin"": 34,
+  ""xmax"": 214,
+  ""ymax"": 184
+}",True,1.0,JSON 字段全部匹配,39.0947,2589,
+87,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=风机，置信度=0.73，主模态=融合，风险等级=中，bbox:xmin=106,ymin=46,xmax=158,ymax=114。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""风机"", ""confidence"": 0.73, ""modality_source"": ""融合"", ""risk_level"": ""中"", ""xmin"": 106, ""ymin"": 46, ""xmax"": 158, ""ymax"": 114}","{
+  ""target_type"": ""风机"",
+  ""confidence"": 0.73,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""中"",
+  ""xmin"": 106,
+  ""ymin"": 46,
+  ""xmax"": 158,
+  ""ymax"": 114
+}",True,1.0,JSON 字段全部匹配,30.2139,1638,
+88,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=工业区，置信度=0.85，主模态=SAR，风险等级=高，bbox:xmin=34,ymin=40,xmax=264,ymax=194。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""工业区"", ""confidence"": 0.85, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 34, ""ymin"": 40, ""xmax"": 264, ""ymax"": 194}","{
+  ""target_type"": ""工业区"",
+  ""confidence"": 0.85,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 34,
+  ""ymin"": 40,
+  ""xmax"": 264,
+  ""ymax"": 194
+}",True,1.0,JSON 字段全部匹配,32.8287,2037,
+86,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=集装箱堆场，置信度=0.78，主模态=SAR，风险等级=中，bbox:xmin=58,ymin=50,xmax=208,ymax=160。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""集装箱堆场"", ""confidence"": 0.78, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 58, ""ymin"": 50, ""xmax"": 208, ""ymax"": 160}",,False,0.0,调用失败，无法评分,60.1248,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+89,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=农田，置信度=0.70，主模态=光学，风险等级=低，bbox:xmin=14,ymin=30,xmax=236,ymax=200。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""农田"", ""confidence"": 0.7, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 14, ""ymin"": 30, ""xmax"": 236, ""ymax"": 200}","{
+  ""target_type"": ""农田"",
+  ""confidence"": 0.7,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""低"",
+  ""xmin"": 14,
+  ""ymin"": 30,
+  ""xmax"": 236,
+  ""ymax"": 200
+}",True,1.0,JSON 字段全部匹配,31.8826,2068,
+91,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=油罐，置信度=0.79，主模态=光学，风险等级=中，bbox:xmin=72,ymin=48,xmax=160,ymax=138。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""油罐"", ""confidence"": 0.79, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 72, ""ymin"": 48, ""xmax"": 160, ""ymax"": 138}","{
+  ""target_type"": ""油罐"",
+  ""confidence"": 0.79,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""中"",
+  ""xmin"": 72,
+  ""ymin"": 48,
+  ""xmax"": 160,
+  ""ymax"": 138
+}",True,1.0,JSON 字段全部匹配,35.8607,2186,
+90,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=船舶，置信度=0.87，主模态=SAR，风险等级=高，bbox:xmin=44,ymin=60,xmax=126,ymax=114。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""船舶"", ""confidence"": 0.87, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 44, ""ymin"": 60, ""xmax"": 126, ""ymax"": 114}","{
+  ""target_type"": ""船舶"",
+  ""confidence"": 0.87,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""高"",
+  ""xmin"": 44,
+  ""ymin"": 60,
+  ""xmax"": 126,
+  ""ymax"": 114
+}",True,1.0,JSON 字段全部匹配,43.024,2749,
+93,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=桥梁，置信度=0.77，主模态=SAR，风险等级=中，bbox:xmin=98,ymin=72,xmax=246,ymax=132。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""桥梁"", ""confidence"": 0.77, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 98, ""ymin"": 72, ""xmax"": 246, ""ymax"": 132}","{
+  ""target_type"": ""桥梁"",
+  ""confidence"": 0.77,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 98,
+  ""ymin"": 72,
+  ""xmax"": 246,
+  ""ymax"": 132
+}",True,1.0,JSON 字段全部匹配,22.6674,1482,
+92,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=跑道，置信度=0.82，主模态=光学，风险等级=中，bbox:xmin=28,ymin=84,xmax=230,ymax=154。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""跑道"", ""confidence"": 0.82, ""modality_source"": ""光学"", ""risk_level"": ""中"", ""xmin"": 28, ""ymin"": 84, ""xmax"": 230, ""ymax"": 154}",,False,0.0,调用失败，无法评分,60.0968,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"
+94,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=飞机，置信度=0.9，主模态=光学，风险等级=高，bbox:xmin=52,ymin=44,xmax=140,ymax=104。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""飞机"", ""confidence"": 0.9, ""modality_source"": ""光学"", ""risk_level"": ""高"", ""xmin"": 52, ""ymin"": 44, ""xmax"": 140, ""ymax"": 104}","{
+  ""target_type"": ""飞机"",
+  ""confidence"": 0.9,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""高"",
+  ""xmin"": 52,
+  ""ymin"": 44,
+  ""xmax"": 140,
+  ""ymax"": 104
+}",True,1.0,JSON 字段全部匹配,38.2248,2343,
+96,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=居民区，置信度=0.67，主模态=融合，风险等级=低，bbox:xmin=34,ymin=36,xmax=218,ymax=186。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""居民区"", ""confidence"": 0.67, ""modality_source"": ""融合"", ""risk_level"": ""低"", ""xmin"": 34, ""ymin"": 36, ""xmax"": 218, ""ymax"": 186}","{
+  ""target_type"": ""居民区"",
+  ""confidence"": 0.67,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""低"",
+  ""xmin"": 34,
+  ""ymin"": 36,
+  ""xmax"": 218,
+  ""ymax"": 186
+}",True,1.0,JSON 字段全部匹配,21.7333,1307,
+97,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=集装箱堆场，置信度=0.79，主模态=SAR，风险等级=中，bbox:xmin=62,ymin=52,xmax=212,ymax=162。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""集装箱堆场"", ""confidence"": 0.79, ""modality_source"": ""SAR"", ""risk_level"": ""中"", ""xmin"": 62, ""ymin"": 52, ""xmax"": 212, ""ymax"": 162}","{
+  ""target_type"": ""集装箱堆场"",
+  ""confidence"": 0.79,
+  ""modality_source"": ""SAR"",
+  ""risk_level"": ""中"",
+  ""xmin"": 62,
+  ""ymin"": 52,
+  ""xmax"": 212,
+  ""ymax"": 162
+}",True,1.0,JSON 字段全部匹配,18.5604,1305,
+95,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=港口，置信度=0.84，主模态=融合，风险等级=高，bbox:xmin=22,ymin=28,xmax=256,ymax=170。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""港口"", ""confidence"": 0.84, ""modality_source"": ""融合"", ""risk_level"": ""高"", ""xmin"": 22, ""ymin"": 28, ""xmax"": 256, ""ymax"": 170}","{
+  ""target_type"": ""港口"",
+  ""confidence"": 0.84,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""高"",
+  ""xmin"": 22,
+  ""ymin"": 28,
+  ""xmax"": 256,
+  ""ymax"": 170
+}",True,1.0,JSON 字段全部匹配,39.6512,2557,
+100,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=农田，置信度=0.72，主模态=光学，风险等级=低，bbox:xmin=18,ymin=32,xmax=240,ymax=202。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""农田"", ""confidence"": 0.72, ""modality_source"": ""光学"", ""risk_level"": ""低"", ""xmin"": 18, ""ymin"": 32, ""xmax"": 240, ""ymax"": 202}","{
+  ""target_type"": ""农田"",
+  ""confidence"": 0.72,
+  ""modality_source"": ""光学"",
+  ""risk_level"": ""低"",
+  ""xmin"": 18,
+  ""ymin"": 32,
+  ""xmax"": 240,
+  ""ymax"": 202
+}",True,1.0,JSON 字段全部匹配,48.2393,3207,
+98,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=风机，置信度=0.74，主模态=融合，风险等级=中，bbox:xmin=110,ymin=48,xmax=162,ymax=116。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""风机"", ""confidence"": 0.74, ""modality_source"": ""融合"", ""risk_level"": ""中"", ""xmin"": 110, ""ymin"": 48, ""xmax"": 162, ""ymax"": 116}","{
+  ""target_type"": ""风机"",
+  ""confidence"": 0.74,
+  ""modality_source"": ""融合"",
+  ""risk_level"": ""中"",
+  ""xmin"": 110,
+  ""ymin"": 48,
+  ""xmax"": 162,
+  ""ymax"": 116
+}",True,1.0,JSON 字段全部匹配,57.1383,3471,
+99,检测结果结构化抽取,json,candidate_ab,platform_3,,qwen3.5-plus,qwen3.5-plus,"请输出JSON：目标类型=工业区，置信度=0.86，主模态=SAR，风险等级=高，bbox:xmin=38,ymin=42,xmax=268,ymax=196。字段 target_type, confidence, modality_source, risk_level, xmin, ymin, xmax, ymax。","{""target_type"": ""工业区"", ""confidence"": 0.86, ""modality_source"": ""SAR"", ""risk_level"": ""高"", ""xmin"": 38, ""ymin"": 42, ""xmax"": 268, ""ymax"": 196}",,False,0.0,调用失败，无法评分,60.0932,0,"请求异常: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=60)"

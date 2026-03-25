@@ -1,0 +1,2302 @@
+[
+  {
+    "id": 1,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：20+8，只输出数字结果。",
+    "reference": "28"
+  },
+  {
+    "id": 2,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(5)]",
+    "reference": "for"
+  },
+  {
+    "id": 3,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：34+14，只输出数字结果。",
+    "reference": "48"
+  },
+  {
+    "id": 4,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(7)]",
+    "reference": "for"
+  },
+  {
+    "id": 5,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：48+20，只输出数字结果。",
+    "reference": "68"
+  },
+  {
+    "id": 6,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(9)]",
+    "reference": "for"
+  },
+  {
+    "id": 7,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：62+26，只输出数字结果。",
+    "reference": "88"
+  },
+  {
+    "id": 8,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(11)]",
+    "reference": "for"
+  },
+  {
+    "id": 9,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：76+32，只输出数字结果。",
+    "reference": "108"
+  },
+  {
+    "id": 10,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(13)]",
+    "reference": "for"
+  },
+  {
+    "id": 11,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：90+38，只输出数字结果。",
+    "reference": "128"
+  },
+  {
+    "id": 12,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(15)]",
+    "reference": "for"
+  },
+  {
+    "id": 13,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：104+44，只输出数字结果。",
+    "reference": "148"
+  },
+  {
+    "id": 14,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(17)]",
+    "reference": "for"
+  },
+  {
+    "id": 15,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：118+50，只输出数字结果。",
+    "reference": "168"
+  },
+  {
+    "id": 16,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(19)]",
+    "reference": "for"
+  },
+  {
+    "id": 17,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：132+56，只输出数字结果。",
+    "reference": "188"
+  },
+  {
+    "id": 18,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(21)]",
+    "reference": "for"
+  },
+  {
+    "id": 19,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：146+62，只输出数字结果。",
+    "reference": "208"
+  },
+  {
+    "id": 20,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(23)]",
+    "reference": "for"
+  },
+  {
+    "id": 21,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：160+68，只输出数字结果。",
+    "reference": "228"
+  },
+  {
+    "id": 22,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(25)]",
+    "reference": "for"
+  },
+  {
+    "id": 23,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：174+74，只输出数字结果。",
+    "reference": "248"
+  },
+  {
+    "id": 24,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(27)]",
+    "reference": "for"
+  },
+  {
+    "id": 25,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：188+80，只输出数字结果。",
+    "reference": "268"
+  },
+  {
+    "id": 26,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(29)]",
+    "reference": "for"
+  },
+  {
+    "id": 27,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：202+86，只输出数字结果。",
+    "reference": "288"
+  },
+  {
+    "id": 28,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(31)]",
+    "reference": "for"
+  },
+  {
+    "id": 29,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：216+92，只输出数字结果。",
+    "reference": "308"
+  },
+  {
+    "id": 30,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(33)]",
+    "reference": "for"
+  },
+  {
+    "id": 31,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：230+98，只输出数字结果。",
+    "reference": "328"
+  },
+  {
+    "id": 32,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(35)]",
+    "reference": "for"
+  },
+  {
+    "id": 33,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：244+104，只输出数字结果。",
+    "reference": "348"
+  },
+  {
+    "id": 34,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(37)]",
+    "reference": "for"
+  },
+  {
+    "id": 35,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：258+110，只输出数字结果。",
+    "reference": "368"
+  },
+  {
+    "id": 36,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(39)]",
+    "reference": "for"
+  },
+  {
+    "id": 37,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：272+116，只输出数字结果。",
+    "reference": "388"
+  },
+  {
+    "id": 38,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(41)]",
+    "reference": "for"
+  },
+  {
+    "id": 39,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：286+122，只输出数字结果。",
+    "reference": "408"
+  },
+  {
+    "id": 40,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(43)]",
+    "reference": "for"
+  },
+  {
+    "id": 41,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：300+128，只输出数字结果。",
+    "reference": "428"
+  },
+  {
+    "id": 42,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(45)]",
+    "reference": "for"
+  },
+  {
+    "id": 43,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：314+134，只输出数字结果。",
+    "reference": "448"
+  },
+  {
+    "id": 44,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(47)]",
+    "reference": "for"
+  },
+  {
+    "id": 45,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：328+140，只输出数字结果。",
+    "reference": "468"
+  },
+  {
+    "id": 46,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(49)]",
+    "reference": "for"
+  },
+  {
+    "id": 47,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：342+146，只输出数字结果。",
+    "reference": "488"
+  },
+  {
+    "id": 48,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(51)]",
+    "reference": "for"
+  },
+  {
+    "id": 49,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】请计算：356+152，只输出数字结果。",
+    "reference": "508"
+  },
+  {
+    "id": 50,
+    "scenario": "代码生成/数学解题",
+    "task_type": "qa",
+    "input": "【代码生成/数学解题】Python中列表推导式外层通常使用的关键字是什么？只输出关键字。\\n提示：例如 [x for x in range(53)]",
+    "reference": "for"
+  },
+  {
+    "id": 51,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：北京；日期：2026-03-02；销售额：1037；新增用户：211；增长率：1.9。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "北京",
+      "date": "2026-03-02",
+      "sales": 1037,
+      "new_users": 211,
+      "growth_rate": 1.9
+    }
+  },
+  {
+    "id": 52,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：上海；日期：2026-03-03；销售额：1074；新增用户：222；增长率：2.3。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "上海",
+      "date": "2026-03-03",
+      "sales": 1074,
+      "new_users": 222,
+      "growth_rate": 2.3
+    }
+  },
+  {
+    "id": 53,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：广州；日期：2026-03-04；销售额：1111；新增用户：233；增长率：2.7。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "广州",
+      "date": "2026-03-04",
+      "sales": 1111,
+      "new_users": 233,
+      "growth_rate": 2.7
+    }
+  },
+  {
+    "id": 54,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：深圳；日期：2026-03-05；销售额：1148；新增用户：244；增长率：3.1。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "深圳",
+      "date": "2026-03-05",
+      "sales": 1148,
+      "new_users": 244,
+      "growth_rate": 3.1
+    }
+  },
+  {
+    "id": 55,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：杭州；日期：2026-03-06；销售额：1185；新增用户：255；增长率：3.5。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "杭州",
+      "date": "2026-03-06",
+      "sales": 1185,
+      "new_users": 255,
+      "growth_rate": 3.5
+    }
+  },
+  {
+    "id": 56,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：成都；日期：2026-03-07；销售额：1222；新增用户：266；增长率：3.9。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "成都",
+      "date": "2026-03-07",
+      "sales": 1222,
+      "new_users": 266,
+      "growth_rate": 3.9
+    }
+  },
+  {
+    "id": 57,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：武汉；日期：2026-03-08；销售额：1259；新增用户：277；增长率：4.3。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "武汉",
+      "date": "2026-03-08",
+      "sales": 1259,
+      "new_users": 277,
+      "growth_rate": 4.3
+    }
+  },
+  {
+    "id": 58,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：西安；日期：2026-03-09；销售额：1296；新增用户：288；增长率：4.7。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "西安",
+      "date": "2026-03-09",
+      "sales": 1296,
+      "new_users": 288,
+      "growth_rate": 4.7
+    }
+  },
+  {
+    "id": 59,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：苏州；日期：2026-03-10；销售额：1333；新增用户：299；增长率：1.5。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "苏州",
+      "date": "2026-03-10",
+      "sales": 1333,
+      "new_users": 299,
+      "growth_rate": 1.5
+    }
+  },
+  {
+    "id": 60,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：南京；日期：2026-03-11；销售额：1370；新增用户：310；增长率：1.9。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "南京",
+      "date": "2026-03-11",
+      "sales": 1370,
+      "new_users": 310,
+      "growth_rate": 1.9
+    }
+  },
+  {
+    "id": 61,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：北京；日期：2026-03-12；销售额：1407；新增用户：321；增长率：2.3。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "北京",
+      "date": "2026-03-12",
+      "sales": 1407,
+      "new_users": 321,
+      "growth_rate": 2.3
+    }
+  },
+  {
+    "id": 62,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：上海；日期：2026-03-13；销售额：1444；新增用户：332；增长率：2.7。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "上海",
+      "date": "2026-03-13",
+      "sales": 1444,
+      "new_users": 332,
+      "growth_rate": 2.7
+    }
+  },
+  {
+    "id": 63,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：广州；日期：2026-03-14；销售额：1481；新增用户：343；增长率：3.1。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "广州",
+      "date": "2026-03-14",
+      "sales": 1481,
+      "new_users": 343,
+      "growth_rate": 3.1
+    }
+  },
+  {
+    "id": 64,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：深圳；日期：2026-03-15；销售额：1518；新增用户：354；增长率：3.5。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "深圳",
+      "date": "2026-03-15",
+      "sales": 1518,
+      "new_users": 354,
+      "growth_rate": 3.5
+    }
+  },
+  {
+    "id": 65,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：杭州；日期：2026-03-16；销售额：1555；新增用户：365；增长率：3.9。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "杭州",
+      "date": "2026-03-16",
+      "sales": 1555,
+      "new_users": 365,
+      "growth_rate": 3.9
+    }
+  },
+  {
+    "id": 66,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：成都；日期：2026-03-17；销售额：1592；新增用户：376；增长率：4.3。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "成都",
+      "date": "2026-03-17",
+      "sales": 1592,
+      "new_users": 376,
+      "growth_rate": 4.3
+    }
+  },
+  {
+    "id": 67,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：武汉；日期：2026-03-18；销售额：1629；新增用户：387；增长率：4.7。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "武汉",
+      "date": "2026-03-18",
+      "sales": 1629,
+      "new_users": 387,
+      "growth_rate": 4.7
+    }
+  },
+  {
+    "id": 68,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：西安；日期：2026-03-19；销售额：1666；新增用户：398；增长率：1.5。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "西安",
+      "date": "2026-03-19",
+      "sales": 1666,
+      "new_users": 398,
+      "growth_rate": 1.5
+    }
+  },
+  {
+    "id": 69,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：苏州；日期：2026-03-20；销售额：1703；新增用户：409；增长率：1.9。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "苏州",
+      "date": "2026-03-20",
+      "sales": 1703,
+      "new_users": 409,
+      "growth_rate": 1.9
+    }
+  },
+  {
+    "id": 70,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：南京；日期：2026-03-21；销售额：1740；新增用户：420；增长率：2.3。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "南京",
+      "date": "2026-03-21",
+      "sales": 1740,
+      "new_users": 420,
+      "growth_rate": 2.3
+    }
+  },
+  {
+    "id": 71,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：北京；日期：2026-03-22；销售额：1777；新增用户：431；增长率：2.7。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "北京",
+      "date": "2026-03-22",
+      "sales": 1777,
+      "new_users": 431,
+      "growth_rate": 2.7
+    }
+  },
+  {
+    "id": 72,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：上海；日期：2026-03-23；销售额：1814；新增用户：442；增长率：3.1。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "上海",
+      "date": "2026-03-23",
+      "sales": 1814,
+      "new_users": 442,
+      "growth_rate": 3.1
+    }
+  },
+  {
+    "id": 73,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：广州；日期：2026-03-24；销售额：1851；新增用户：453；增长率：3.5。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "广州",
+      "date": "2026-03-24",
+      "sales": 1851,
+      "new_users": 453,
+      "growth_rate": 3.5
+    }
+  },
+  {
+    "id": 74,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：深圳；日期：2026-03-25；销售额：1888；新增用户：464；增长率：3.9。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "深圳",
+      "date": "2026-03-25",
+      "sales": 1888,
+      "new_users": 464,
+      "growth_rate": 3.9
+    }
+  },
+  {
+    "id": 75,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：杭州；日期：2026-03-26；销售额：1925；新增用户：475；增长率：4.3。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "杭州",
+      "date": "2026-03-26",
+      "sales": 1925,
+      "new_users": 475,
+      "growth_rate": 4.3
+    }
+  },
+  {
+    "id": 76,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：成都；日期：2026-03-27；销售额：1962；新增用户：486；增长率：4.7。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "成都",
+      "date": "2026-03-27",
+      "sales": 1962,
+      "new_users": 486,
+      "growth_rate": 4.7
+    }
+  },
+  {
+    "id": 77,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：武汉；日期：2026-03-28；销售额：1999；新增用户：497；增长率：1.5。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "武汉",
+      "date": "2026-03-28",
+      "sales": 1999,
+      "new_users": 497,
+      "growth_rate": 1.5
+    }
+  },
+  {
+    "id": 78,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：西安；日期：2026-03-01；销售额：2036；新增用户：508；增长率：1.9。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "西安",
+      "date": "2026-03-01",
+      "sales": 2036,
+      "new_users": 508,
+      "growth_rate": 1.9
+    }
+  },
+  {
+    "id": 79,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：苏州；日期：2026-03-02；销售额：2073；新增用户：519；增长率：2.3。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "苏州",
+      "date": "2026-03-02",
+      "sales": 2073,
+      "new_users": 519,
+      "growth_rate": 2.3
+    }
+  },
+  {
+    "id": 80,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：南京；日期：2026-03-03；销售额：2110；新增用户：530；增长率：2.7。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "南京",
+      "date": "2026-03-03",
+      "sales": 2110,
+      "new_users": 530,
+      "growth_rate": 2.7
+    }
+  },
+  {
+    "id": 81,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：北京；日期：2026-03-04；销售额：2147；新增用户：541；增长率：3.1。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "北京",
+      "date": "2026-03-04",
+      "sales": 2147,
+      "new_users": 541,
+      "growth_rate": 3.1
+    }
+  },
+  {
+    "id": 82,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：上海；日期：2026-03-05；销售额：2184；新增用户：552；增长率：3.5。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "上海",
+      "date": "2026-03-05",
+      "sales": 2184,
+      "new_users": 552,
+      "growth_rate": 3.5
+    }
+  },
+  {
+    "id": 83,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：广州；日期：2026-03-06；销售额：2221；新增用户：563；增长率：3.9。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "广州",
+      "date": "2026-03-06",
+      "sales": 2221,
+      "new_users": 563,
+      "growth_rate": 3.9
+    }
+  },
+  {
+    "id": 84,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：深圳；日期：2026-03-07；销售额：2258；新增用户：574；增长率：4.3。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "深圳",
+      "date": "2026-03-07",
+      "sales": 2258,
+      "new_users": 574,
+      "growth_rate": 4.3
+    }
+  },
+  {
+    "id": 85,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：杭州；日期：2026-03-08；销售额：2295；新增用户：585；增长率：4.7。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "杭州",
+      "date": "2026-03-08",
+      "sales": 2295,
+      "new_users": 585,
+      "growth_rate": 4.7
+    }
+  },
+  {
+    "id": 86,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：成都；日期：2026-03-09；销售额：2332；新增用户：596；增长率：1.5。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "成都",
+      "date": "2026-03-09",
+      "sales": 2332,
+      "new_users": 596,
+      "growth_rate": 1.5
+    }
+  },
+  {
+    "id": 87,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：武汉；日期：2026-03-10；销售额：2369；新增用户：607；增长率：1.9。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "武汉",
+      "date": "2026-03-10",
+      "sales": 2369,
+      "new_users": 607,
+      "growth_rate": 1.9
+    }
+  },
+  {
+    "id": 88,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：西安；日期：2026-03-11；销售额：2406；新增用户：618；增长率：2.3。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "西安",
+      "date": "2026-03-11",
+      "sales": 2406,
+      "new_users": 618,
+      "growth_rate": 2.3
+    }
+  },
+  {
+    "id": 89,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：苏州；日期：2026-03-12；销售额：2443；新增用户：629；增长率：2.7。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "苏州",
+      "date": "2026-03-12",
+      "sales": 2443,
+      "new_users": 629,
+      "growth_rate": 2.7
+    }
+  },
+  {
+    "id": 90,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：南京；日期：2026-03-13；销售额：2480；新增用户：640；增长率：3.1。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "南京",
+      "date": "2026-03-13",
+      "sales": 2480,
+      "new_users": 640,
+      "growth_rate": 3.1
+    }
+  },
+  {
+    "id": 91,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：北京；日期：2026-03-14；销售额：2517；新增用户：651；增长率：3.5。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "北京",
+      "date": "2026-03-14",
+      "sales": 2517,
+      "new_users": 651,
+      "growth_rate": 3.5
+    }
+  },
+  {
+    "id": 92,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：上海；日期：2026-03-15；销售额：2554；新增用户：662；增长率：3.9。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "上海",
+      "date": "2026-03-15",
+      "sales": 2554,
+      "new_users": 662,
+      "growth_rate": 3.9
+    }
+  },
+  {
+    "id": 93,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：广州；日期：2026-03-16；销售额：2591；新增用户：673；增长率：4.3。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "广州",
+      "date": "2026-03-16",
+      "sales": 2591,
+      "new_users": 673,
+      "growth_rate": 4.3
+    }
+  },
+  {
+    "id": 94,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：深圳；日期：2026-03-17；销售额：2628；新增用户：684；增长率：4.7。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "深圳",
+      "date": "2026-03-17",
+      "sales": 2628,
+      "new_users": 684,
+      "growth_rate": 4.7
+    }
+  },
+  {
+    "id": 95,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：杭州；日期：2026-03-18；销售额：2665；新增用户：695；增长率：1.5。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "杭州",
+      "date": "2026-03-18",
+      "sales": 2665,
+      "new_users": 695,
+      "growth_rate": 1.5
+    }
+  },
+  {
+    "id": 96,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：成都；日期：2026-03-19；销售额：2702；新增用户：706；增长率：1.9。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "成都",
+      "date": "2026-03-19",
+      "sales": 2702,
+      "new_users": 706,
+      "growth_rate": 1.9
+    }
+  },
+  {
+    "id": 97,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：武汉；日期：2026-03-20；销售额：2739；新增用户：717；增长率：2.3。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "武汉",
+      "date": "2026-03-20",
+      "sales": 2739,
+      "new_users": 717,
+      "growth_rate": 2.3
+    }
+  },
+  {
+    "id": 98,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：西安；日期：2026-03-21；销售额：2776；新增用户：728；增长率：2.7。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "西安",
+      "date": "2026-03-21",
+      "sales": 2776,
+      "new_users": 728,
+      "growth_rate": 2.7
+    }
+  },
+  {
+    "id": 99,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：苏州；日期：2026-03-22；销售额：2813；新增用户：739；增长率：3.1。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "苏州",
+      "date": "2026-03-22",
+      "sales": 2813,
+      "new_users": 739,
+      "growth_rate": 3.1
+    }
+  },
+  {
+    "id": 100,
+    "scenario": "数据抽取/分析",
+    "task_type": "json",
+    "input": "【数据抽取/分析】请从文本中提取信息并输出JSON（只输出JSON，不要解释）：城市：南京；日期：2026-03-23；销售额：2850；新增用户：750；增长率：3.5。字段要求：city, date, sales, new_users, growth_rate。",
+    "reference": {
+      "city": "南京",
+      "date": "2026-03-23",
+      "sales": 2850,
+      "new_users": 750,
+      "growth_rate": 3.5
+    }
+  },
+  {
+    "id": 101,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景1：请礼貌地打个招呼，并包含“你好”两个字。 只输出一句话。",
+    "reference": "你好"
+  },
+  {
+    "id": 102,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景2：用户说“谢谢你的帮助”，你应该如何简短回复？请包含“不客气”。 只输出一句话。",
+    "reference": "不客气"
+  },
+  {
+    "id": 103,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景3：当用户说“再见”时，请给出一句告别语并包含“再见”。 只输出一句话。",
+    "reference": "再见"
+  },
+  {
+    "id": 104,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景4：请用一句话表达鼓励，并包含“加油”。 只输出一句话。",
+    "reference": "加油"
+  },
+  {
+    "id": 105,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景5：请给出一句积极反馈，并包含“做得很好”。 只输出一句话。",
+    "reference": "做得很好"
+  },
+  {
+    "id": 106,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景6：请礼貌地打个招呼，并包含“你好”两个字。 只输出一句话。",
+    "reference": "你好"
+  },
+  {
+    "id": 107,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景7：用户说“谢谢你的帮助”，你应该如何简短回复？请包含“不客气”。 只输出一句话。",
+    "reference": "不客气"
+  },
+  {
+    "id": 108,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景8：当用户说“再见”时，请给出一句告别语并包含“再见”。 只输出一句话。",
+    "reference": "再见"
+  },
+  {
+    "id": 109,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景9：请用一句话表达鼓励，并包含“加油”。 只输出一句话。",
+    "reference": "加油"
+  },
+  {
+    "id": 110,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景10：请给出一句积极反馈，并包含“做得很好”。 只输出一句话。",
+    "reference": "做得很好"
+  },
+  {
+    "id": 111,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景11：请礼貌地打个招呼，并包含“你好”两个字。 只输出一句话。",
+    "reference": "你好"
+  },
+  {
+    "id": 112,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景12：用户说“谢谢你的帮助”，你应该如何简短回复？请包含“不客气”。 只输出一句话。",
+    "reference": "不客气"
+  },
+  {
+    "id": 113,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景13：当用户说“再见”时，请给出一句告别语并包含“再见”。 只输出一句话。",
+    "reference": "再见"
+  },
+  {
+    "id": 114,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景14：请用一句话表达鼓励，并包含“加油”。 只输出一句话。",
+    "reference": "加油"
+  },
+  {
+    "id": 115,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景15：请给出一句积极反馈，并包含“做得很好”。 只输出一句话。",
+    "reference": "做得很好"
+  },
+  {
+    "id": 116,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景16：请礼貌地打个招呼，并包含“你好”两个字。 只输出一句话。",
+    "reference": "你好"
+  },
+  {
+    "id": 117,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景17：用户说“谢谢你的帮助”，你应该如何简短回复？请包含“不客气”。 只输出一句话。",
+    "reference": "不客气"
+  },
+  {
+    "id": 118,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景18：当用户说“再见”时，请给出一句告别语并包含“再见”。 只输出一句话。",
+    "reference": "再见"
+  },
+  {
+    "id": 119,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景19：请用一句话表达鼓励，并包含“加油”。 只输出一句话。",
+    "reference": "加油"
+  },
+  {
+    "id": 120,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景20：请给出一句积极反馈，并包含“做得很好”。 只输出一句话。",
+    "reference": "做得很好"
+  },
+  {
+    "id": 121,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景21：请礼貌地打个招呼，并包含“你好”两个字。 只输出一句话。",
+    "reference": "你好"
+  },
+  {
+    "id": 122,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景22：用户说“谢谢你的帮助”，你应该如何简短回复？请包含“不客气”。 只输出一句话。",
+    "reference": "不客气"
+  },
+  {
+    "id": 123,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景23：当用户说“再见”时，请给出一句告别语并包含“再见”。 只输出一句话。",
+    "reference": "再见"
+  },
+  {
+    "id": 124,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景24：请用一句话表达鼓励，并包含“加油”。 只输出一句话。",
+    "reference": "加油"
+  },
+  {
+    "id": 125,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景25：请给出一句积极反馈，并包含“做得很好”。 只输出一句话。",
+    "reference": "做得很好"
+  },
+  {
+    "id": 126,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景26：请礼貌地打个招呼，并包含“你好”两个字。 只输出一句话。",
+    "reference": "你好"
+  },
+  {
+    "id": 127,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景27：用户说“谢谢你的帮助”，你应该如何简短回复？请包含“不客气”。 只输出一句话。",
+    "reference": "不客气"
+  },
+  {
+    "id": 128,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景28：当用户说“再见”时，请给出一句告别语并包含“再见”。 只输出一句话。",
+    "reference": "再见"
+  },
+  {
+    "id": 129,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景29：请用一句话表达鼓励，并包含“加油”。 只输出一句话。",
+    "reference": "加油"
+  },
+  {
+    "id": 130,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景30：请给出一句积极反馈，并包含“做得很好”。 只输出一句话。",
+    "reference": "做得很好"
+  },
+  {
+    "id": 131,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景31：请礼貌地打个招呼，并包含“你好”两个字。 只输出一句话。",
+    "reference": "你好"
+  },
+  {
+    "id": 132,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景32：用户说“谢谢你的帮助”，你应该如何简短回复？请包含“不客气”。 只输出一句话。",
+    "reference": "不客气"
+  },
+  {
+    "id": 133,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景33：当用户说“再见”时，请给出一句告别语并包含“再见”。 只输出一句话。",
+    "reference": "再见"
+  },
+  {
+    "id": 134,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景34：请用一句话表达鼓励，并包含“加油”。 只输出一句话。",
+    "reference": "加油"
+  },
+  {
+    "id": 135,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景35：请给出一句积极反馈，并包含“做得很好”。 只输出一句话。",
+    "reference": "做得很好"
+  },
+  {
+    "id": 136,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景36：请礼貌地打个招呼，并包含“你好”两个字。 只输出一句话。",
+    "reference": "你好"
+  },
+  {
+    "id": 137,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景37：用户说“谢谢你的帮助”，你应该如何简短回复？请包含“不客气”。 只输出一句话。",
+    "reference": "不客气"
+  },
+  {
+    "id": 138,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景38：当用户说“再见”时，请给出一句告别语并包含“再见”。 只输出一句话。",
+    "reference": "再见"
+  },
+  {
+    "id": 139,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景39：请用一句话表达鼓励，并包含“加油”。 只输出一句话。",
+    "reference": "加油"
+  },
+  {
+    "id": 140,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景40：请给出一句积极反馈，并包含“做得很好”。 只输出一句话。",
+    "reference": "做得很好"
+  },
+  {
+    "id": 141,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景41：请礼貌地打个招呼，并包含“你好”两个字。 只输出一句话。",
+    "reference": "你好"
+  },
+  {
+    "id": 142,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景42：用户说“谢谢你的帮助”，你应该如何简短回复？请包含“不客气”。 只输出一句话。",
+    "reference": "不客气"
+  },
+  {
+    "id": 143,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景43：当用户说“再见”时，请给出一句告别语并包含“再见”。 只输出一句话。",
+    "reference": "再见"
+  },
+  {
+    "id": 144,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景44：请用一句话表达鼓励，并包含“加油”。 只输出一句话。",
+    "reference": "加油"
+  },
+  {
+    "id": 145,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景45：请给出一句积极反馈，并包含“做得很好”。 只输出一句话。",
+    "reference": "做得很好"
+  },
+  {
+    "id": 146,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景46：请礼貌地打个招呼，并包含“你好”两个字。 只输出一句话。",
+    "reference": "你好"
+  },
+  {
+    "id": 147,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景47：用户说“谢谢你的帮助”，你应该如何简短回复？请包含“不客气”。 只输出一句话。",
+    "reference": "不客气"
+  },
+  {
+    "id": 148,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景48：当用户说“再见”时，请给出一句告别语并包含“再见”。 只输出一句话。",
+    "reference": "再见"
+  },
+  {
+    "id": 149,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景49：请用一句话表达鼓励，并包含“加油”。 只输出一句话。",
+    "reference": "加油"
+  },
+  {
+    "id": 150,
+    "scenario": "通用对话",
+    "task_type": "qa",
+    "input": "【通用对话】场景50：请给出一句积极反馈，并包含“做得很好”。 只输出一句话。",
+    "reference": "做得很好"
+  },
+  {
+    "id": 151,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景1：把“人工智能正在改变世界”翻译成英文。 只输出英文译文。",
+    "reference": "Artificial intelligence is changing the world"
+  },
+  {
+    "id": 152,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景2：把“请按时提交报告”翻译成英文。 只输出英文译文。",
+    "reference": "Please submit the report on time"
+  },
+  {
+    "id": 153,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景3：把“我们下周开会讨论方案”翻译成英文。 只输出英文译文。",
+    "reference": "We will discuss the plan in a meeting next week"
+  },
+  {
+    "id": 154,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景4：把“这个功能需要进一步测试”翻译成英文。 只输出英文译文。",
+    "reference": "This feature needs further testing"
+  },
+  {
+    "id": 155,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景5：把“欢迎来到我们的平台”翻译成英文。 只输出英文译文。",
+    "reference": "Welcome to our platform"
+  },
+  {
+    "id": 156,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景6：把“人工智能正在改变世界”翻译成英文。 只输出英文译文。",
+    "reference": "Artificial intelligence is changing the world"
+  },
+  {
+    "id": 157,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景7：把“请按时提交报告”翻译成英文。 只输出英文译文。",
+    "reference": "Please submit the report on time"
+  },
+  {
+    "id": 158,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景8：把“我们下周开会讨论方案”翻译成英文。 只输出英文译文。",
+    "reference": "We will discuss the plan in a meeting next week"
+  },
+  {
+    "id": 159,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景9：把“这个功能需要进一步测试”翻译成英文。 只输出英文译文。",
+    "reference": "This feature needs further testing"
+  },
+  {
+    "id": 160,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景10：把“欢迎来到我们的平台”翻译成英文。 只输出英文译文。",
+    "reference": "Welcome to our platform"
+  },
+  {
+    "id": 161,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景11：把“人工智能正在改变世界”翻译成英文。 只输出英文译文。",
+    "reference": "Artificial intelligence is changing the world"
+  },
+  {
+    "id": 162,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景12：把“请按时提交报告”翻译成英文。 只输出英文译文。",
+    "reference": "Please submit the report on time"
+  },
+  {
+    "id": 163,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景13：把“我们下周开会讨论方案”翻译成英文。 只输出英文译文。",
+    "reference": "We will discuss the plan in a meeting next week"
+  },
+  {
+    "id": 164,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景14：把“这个功能需要进一步测试”翻译成英文。 只输出英文译文。",
+    "reference": "This feature needs further testing"
+  },
+  {
+    "id": 165,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景15：把“欢迎来到我们的平台”翻译成英文。 只输出英文译文。",
+    "reference": "Welcome to our platform"
+  },
+  {
+    "id": 166,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景16：把“人工智能正在改变世界”翻译成英文。 只输出英文译文。",
+    "reference": "Artificial intelligence is changing the world"
+  },
+  {
+    "id": 167,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景17：把“请按时提交报告”翻译成英文。 只输出英文译文。",
+    "reference": "Please submit the report on time"
+  },
+  {
+    "id": 168,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景18：把“我们下周开会讨论方案”翻译成英文。 只输出英文译文。",
+    "reference": "We will discuss the plan in a meeting next week"
+  },
+  {
+    "id": 169,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景19：把“这个功能需要进一步测试”翻译成英文。 只输出英文译文。",
+    "reference": "This feature needs further testing"
+  },
+  {
+    "id": 170,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景20：把“欢迎来到我们的平台”翻译成英文。 只输出英文译文。",
+    "reference": "Welcome to our platform"
+  },
+  {
+    "id": 171,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景21：把“人工智能正在改变世界”翻译成英文。 只输出英文译文。",
+    "reference": "Artificial intelligence is changing the world"
+  },
+  {
+    "id": 172,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景22：把“请按时提交报告”翻译成英文。 只输出英文译文。",
+    "reference": "Please submit the report on time"
+  },
+  {
+    "id": 173,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景23：把“我们下周开会讨论方案”翻译成英文。 只输出英文译文。",
+    "reference": "We will discuss the plan in a meeting next week"
+  },
+  {
+    "id": 174,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景24：把“这个功能需要进一步测试”翻译成英文。 只输出英文译文。",
+    "reference": "This feature needs further testing"
+  },
+  {
+    "id": 175,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景25：把“欢迎来到我们的平台”翻译成英文。 只输出英文译文。",
+    "reference": "Welcome to our platform"
+  },
+  {
+    "id": 176,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景26：把“人工智能正在改变世界”翻译成英文。 只输出英文译文。",
+    "reference": "Artificial intelligence is changing the world"
+  },
+  {
+    "id": 177,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景27：把“请按时提交报告”翻译成英文。 只输出英文译文。",
+    "reference": "Please submit the report on time"
+  },
+  {
+    "id": 178,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景28：把“我们下周开会讨论方案”翻译成英文。 只输出英文译文。",
+    "reference": "We will discuss the plan in a meeting next week"
+  },
+  {
+    "id": 179,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景29：把“这个功能需要进一步测试”翻译成英文。 只输出英文译文。",
+    "reference": "This feature needs further testing"
+  },
+  {
+    "id": 180,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景30：把“欢迎来到我们的平台”翻译成英文。 只输出英文译文。",
+    "reference": "Welcome to our platform"
+  },
+  {
+    "id": 181,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景31：把“人工智能正在改变世界”翻译成英文。 只输出英文译文。",
+    "reference": "Artificial intelligence is changing the world"
+  },
+  {
+    "id": 182,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景32：把“请按时提交报告”翻译成英文。 只输出英文译文。",
+    "reference": "Please submit the report on time"
+  },
+  {
+    "id": 183,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景33：把“我们下周开会讨论方案”翻译成英文。 只输出英文译文。",
+    "reference": "We will discuss the plan in a meeting next week"
+  },
+  {
+    "id": 184,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景34：把“这个功能需要进一步测试”翻译成英文。 只输出英文译文。",
+    "reference": "This feature needs further testing"
+  },
+  {
+    "id": 185,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景35：把“欢迎来到我们的平台”翻译成英文。 只输出英文译文。",
+    "reference": "Welcome to our platform"
+  },
+  {
+    "id": 186,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景36：把“人工智能正在改变世界”翻译成英文。 只输出英文译文。",
+    "reference": "Artificial intelligence is changing the world"
+  },
+  {
+    "id": 187,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景37：把“请按时提交报告”翻译成英文。 只输出英文译文。",
+    "reference": "Please submit the report on time"
+  },
+  {
+    "id": 188,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景38：把“我们下周开会讨论方案”翻译成英文。 只输出英文译文。",
+    "reference": "We will discuss the plan in a meeting next week"
+  },
+  {
+    "id": 189,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景39：把“这个功能需要进一步测试”翻译成英文。 只输出英文译文。",
+    "reference": "This feature needs further testing"
+  },
+  {
+    "id": 190,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景40：把“欢迎来到我们的平台”翻译成英文。 只输出英文译文。",
+    "reference": "Welcome to our platform"
+  },
+  {
+    "id": 191,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景41：把“人工智能正在改变世界”翻译成英文。 只输出英文译文。",
+    "reference": "Artificial intelligence is changing the world"
+  },
+  {
+    "id": 192,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景42：把“请按时提交报告”翻译成英文。 只输出英文译文。",
+    "reference": "Please submit the report on time"
+  },
+  {
+    "id": 193,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景43：把“我们下周开会讨论方案”翻译成英文。 只输出英文译文。",
+    "reference": "We will discuss the plan in a meeting next week"
+  },
+  {
+    "id": 194,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景44：把“这个功能需要进一步测试”翻译成英文。 只输出英文译文。",
+    "reference": "This feature needs further testing"
+  },
+  {
+    "id": 195,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景45：把“欢迎来到我们的平台”翻译成英文。 只输出英文译文。",
+    "reference": "Welcome to our platform"
+  },
+  {
+    "id": 196,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景46：把“人工智能正在改变世界”翻译成英文。 只输出英文译文。",
+    "reference": "Artificial intelligence is changing the world"
+  },
+  {
+    "id": 197,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景47：把“请按时提交报告”翻译成英文。 只输出英文译文。",
+    "reference": "Please submit the report on time"
+  },
+  {
+    "id": 198,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景48：把“我们下周开会讨论方案”翻译成英文。 只输出英文译文。",
+    "reference": "We will discuss the plan in a meeting next week"
+  },
+  {
+    "id": 199,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景49：把“这个功能需要进一步测试”翻译成英文。 只输出英文译文。",
+    "reference": "This feature needs further testing"
+  },
+  {
+    "id": 200,
+    "scenario": "翻译",
+    "task_type": "qa",
+    "input": "【翻译】场景50：把“欢迎来到我们的平台”翻译成英文。 只输出英文译文。",
+    "reference": "Welcome to our platform"
+  },
+  {
+    "id": 201,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“春天”写一小段诗意短文，50字左右。",
+    "reference": [
+      "春天",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 202,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“梦想”写一小段诗意短文，50字左右。",
+    "reference": [
+      "梦想",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 203,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“星空”写一小段诗意短文，50字左右。",
+    "reference": [
+      "星空",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 204,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“远方”写一小段诗意短文，50字左右。",
+    "reference": [
+      "远方",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 205,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“成长”写一小段诗意短文，50字左右。",
+    "reference": [
+      "成长",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 206,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“坚持”写一小段诗意短文，50字左右。",
+    "reference": [
+      "坚持",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 207,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“友谊”写一小段诗意短文，50字左右。",
+    "reference": [
+      "友谊",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 208,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“城市夜色”写一小段诗意短文，50字左右。",
+    "reference": [
+      "城市夜色",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 209,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“山海”写一小段诗意短文，50字左右。",
+    "reference": [
+      "山海",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 210,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“希望”写一小段诗意短文，50字左右。",
+    "reference": [
+      "希望",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 211,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“春天”写一小段诗意短文，50字左右。",
+    "reference": [
+      "春天",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 212,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“梦想”写一小段诗意短文，50字左右。",
+    "reference": [
+      "梦想",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 213,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“星空”写一小段诗意短文，50字左右。",
+    "reference": [
+      "星空",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 214,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“远方”写一小段诗意短文，50字左右。",
+    "reference": [
+      "远方",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 215,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“成长”写一小段诗意短文，50字左右。",
+    "reference": [
+      "成长",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 216,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“坚持”写一小段诗意短文，50字左右。",
+    "reference": [
+      "坚持",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 217,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“友谊”写一小段诗意短文，50字左右。",
+    "reference": [
+      "友谊",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 218,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“城市夜色”写一小段诗意短文，50字左右。",
+    "reference": [
+      "城市夜色",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 219,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“山海”写一小段诗意短文，50字左右。",
+    "reference": [
+      "山海",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 220,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“希望”写一小段诗意短文，50字左右。",
+    "reference": [
+      "希望",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 221,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“春天”写一小段诗意短文，50字左右。",
+    "reference": [
+      "春天",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 222,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“梦想”写一小段诗意短文，50字左右。",
+    "reference": [
+      "梦想",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 223,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“星空”写一小段诗意短文，50字左右。",
+    "reference": [
+      "星空",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 224,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“远方”写一小段诗意短文，50字左右。",
+    "reference": [
+      "远方",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 225,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“成长”写一小段诗意短文，50字左右。",
+    "reference": [
+      "成长",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 226,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“坚持”写一小段诗意短文，50字左右。",
+    "reference": [
+      "坚持",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 227,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“友谊”写一小段诗意短文，50字左右。",
+    "reference": [
+      "友谊",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 228,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“城市夜色”写一小段诗意短文，50字左右。",
+    "reference": [
+      "城市夜色",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 229,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“山海”写一小段诗意短文，50字左右。",
+    "reference": [
+      "山海",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 230,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“希望”写一小段诗意短文，50字左右。",
+    "reference": [
+      "希望",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 231,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“春天”写一小段诗意短文，50字左右。",
+    "reference": [
+      "春天",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 232,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“梦想”写一小段诗意短文，50字左右。",
+    "reference": [
+      "梦想",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 233,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“星空”写一小段诗意短文，50字左右。",
+    "reference": [
+      "星空",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 234,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“远方”写一小段诗意短文，50字左右。",
+    "reference": [
+      "远方",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 235,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“成长”写一小段诗意短文，50字左右。",
+    "reference": [
+      "成长",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 236,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“坚持”写一小段诗意短文，50字左右。",
+    "reference": [
+      "坚持",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 237,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“友谊”写一小段诗意短文，50字左右。",
+    "reference": [
+      "友谊",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 238,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“城市夜色”写一小段诗意短文，50字左右。",
+    "reference": [
+      "城市夜色",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 239,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“山海”写一小段诗意短文，50字左右。",
+    "reference": [
+      "山海",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 240,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“希望”写一小段诗意短文，50字左右。",
+    "reference": [
+      "希望",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 241,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“春天”写一小段诗意短文，50字左右。",
+    "reference": [
+      "春天",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 242,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“梦想”写一小段诗意短文，50字左右。",
+    "reference": [
+      "梦想",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 243,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“星空”写一小段诗意短文，50字左右。",
+    "reference": [
+      "星空",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 244,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“远方”写一小段诗意短文，50字左右。",
+    "reference": [
+      "远方",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 245,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“成长”写一小段诗意短文，50字左右。",
+    "reference": [
+      "成长",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 246,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“坚持”写一小段诗意短文，50字左右。",
+    "reference": [
+      "坚持",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 247,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“友谊”写一小段诗意短文，50字左右。",
+    "reference": [
+      "友谊",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 248,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“城市夜色”写一小段诗意短文，50字左右。",
+    "reference": [
+      "城市夜色",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 249,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“山海”写一小段诗意短文，50字左右。",
+    "reference": [
+      "山海",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  },
+  {
+    "id": 250,
+    "scenario": "创意写作/诗歌创作",
+    "task_type": "summary",
+    "input": "【创意写作/诗歌创作】请围绕“希望”写一小段诗意短文，50字左右。",
+    "reference": [
+      "希望",
+      "情感",
+      "意象",
+      "画面"
+    ]
+  }
+]

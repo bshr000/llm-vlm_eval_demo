@@ -1,0 +1,14 @@
+[
+    {
+      "id": "1",
+      "image": "data/images/1.png",
+      "question": "图中有几个人？",
+      "answer": "6"
+    },
+    {
+      "id": "2",
+      "image": "data/images/2.png",
+      "question": "图中的动物是什么？",
+      "answer": "cat"
+    }
+  ]
